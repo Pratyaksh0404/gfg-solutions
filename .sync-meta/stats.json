@@ -1739,5 +1739,18 @@
       "Graph",
       "DFS"
     ]
+  },
+  {
+    "slug": "minimum-number-of-edges-between-two-vertices",
+    "title": "Minimum Edges Between Two Vertices",
+    "difficulty": "Easy",
+    "language": "python",
+    "path": "minimum-number-of-edges-between-two-vertices/",
+    "url": "https://www.geeksforgeeks.org/problems/minimum-number-of-edges-between-two-vertices/1",
+    "topics": [
+      "Graph",
+      "DFS",
+      "BFS"
+    ]
   }
 ]
