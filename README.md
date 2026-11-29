@@ -1,6 +1,6 @@
 # Solutions
 
-**Total solved:** 148 &nbsp;|&nbsp; 🟢 Easy: 42 &nbsp;|&nbsp; 🟡 Medium: 75 &nbsp;|&nbsp; 🔴 Hard: 13
+**Total solved:** 149 &nbsp;|&nbsp; 🟢 Easy: 43 &nbsp;|&nbsp; 🟡 Medium: 75 &nbsp;|&nbsp; 🔴 Hard: 13
 
 _Auto-generated. Do not edit by hand — it will be overwritten on the next sync._
 
@@ -63,7 +63,8 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | # | My Solution | Difficulty | Language |
 |---|---|---|---|
 | 1 | [Min Steps by Knight](steps-by-knight5927/) | Medium | python |
-| 2 | [Path Exists Between Two Vertices](path-exists/) | Easy | python |
+| 2 | [Minimum Edges Between Two Vertices](minimum-number-of-edges-between-two-vertices/) | Easy | python |
+| 3 | [Path Exists Between Two Vertices](path-exists/) | Easy | python |
 
 ## Binary Representation
 
@@ -136,10 +137,11 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | # | My Solution | Difficulty | Language |
 |---|---|---|---|
 | 1 | [Count Indices That Escape the Array](good-stones--170647/) | Medium | python |
-| 2 | [Minimum Time to Finish Project](project-manager--141631/) | Medium | python |
-| 3 | [Party in Town](party-in-town3951/) | Medium | python |
-| 4 | [Path Exists Between Two Vertices](path-exists/) | Easy | python |
-| 5 | [Shortest Safe Route in Grid](find-shortest-safe-route-in-a-matrix/) | Medium | python |
+| 2 | [Minimum Edges Between Two Vertices](minimum-number-of-edges-between-two-vertices/) | Easy | python |
+| 3 | [Minimum Time to Finish Project](project-manager--141631/) | Medium | python |
+| 4 | [Party in Town](party-in-town3951/) | Medium | python |
+| 5 | [Path Exists Between Two Vertices](path-exists/) | Easy | python |
+| 6 | [Shortest Safe Route in Grid](find-shortest-safe-route-in-a-matrix/) | Medium | python |
 
 ## Disjoint Set
 
@@ -200,12 +202,13 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | 4 | [Min Edge Movements to Connect a Graph](connecting-the-graph/) | Medium | python |
 | 5 | [Min Edge Reversals for Path](minimum-edges/) | Medium | python |
 | 6 | [Min Steps by Knight](steps-by-knight5927/) | Medium | python |
-| 7 | [Minimum Time to Finish Project](project-manager--141631/) | Medium | python |
-| 8 | [Negative Weight Cycle](negative-weight-cycle3504/) | Medium | python |
-| 9 | [Path Exists Between Two Vertices](path-exists/) | Easy | python |
-| 10 | [Shortest Path From 1 To n](shortest-path-from-1-to-n0156/) | Easy | python |
-| 11 | [Shortest Safe Route in Grid](find-shortest-safe-route-in-a-matrix/) | Medium | python |
-| 12 | [Your Social Network](your-social-network0328/) | Medium | python |
+| 7 | [Minimum Edges Between Two Vertices](minimum-number-of-edges-between-two-vertices/) | Easy | python |
+| 8 | [Minimum Time to Finish Project](project-manager--141631/) | Medium | python |
+| 9 | [Negative Weight Cycle](negative-weight-cycle3504/) | Medium | python |
+| 10 | [Path Exists Between Two Vertices](path-exists/) | Easy | python |
+| 11 | [Shortest Path From 1 To n](shortest-path-from-1-to-n0156/) | Easy | python |
+| 12 | [Shortest Safe Route in Grid](find-shortest-safe-route-in-a-matrix/) | Medium | python |
+| 13 | [Your Social Network](your-social-network0328/) | Medium | python |
 
 ## Greedy
 
