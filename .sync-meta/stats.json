@@ -1752,5 +1752,17 @@
       "DFS",
       "BFS"
     ]
+  },
+  {
+    "slug": "possible-paths-between-2-vertices-1587115620",
+    "title": "Count Paths Between Two Vertices",
+    "difficulty": "Medium",
+    "language": "python",
+    "path": "possible-paths-between-2-vertices-1587115620/",
+    "url": "https://www.geeksforgeeks.org/problems/possible-paths-between-2-vertices-1587115620/1",
+    "topics": [
+      "DFS",
+      "Graph"
+    ]
   }
 ]
