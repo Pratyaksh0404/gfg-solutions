@@ -1764,5 +1764,18 @@
       "DFS",
       "Graph"
     ]
+  },
+  {
+    "slug": "detect-cycle-in-an-undirected-graph",
+    "title": "Undirected Graph Cycle",
+    "difficulty": "Medium",
+    "language": "python",
+    "path": "detect-cycle-in-an-undirected-graph/",
+    "url": "https://www.geeksforgeeks.org/problems/detect-cycle-in-an-undirected-graph/1",
+    "topics": [
+      "DFS",
+      "Graph",
+      "union-find"
+    ]
   }
 ]
