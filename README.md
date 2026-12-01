@@ -1,6 +1,6 @@
 # Solutions
 
-**Total solved:** 150 &nbsp;|&nbsp; 🟢 Easy: 43 &nbsp;|&nbsp; 🟡 Medium: 76 &nbsp;|&nbsp; 🔴 Hard: 13
+**Total solved:** 151 &nbsp;|&nbsp; 🟢 Easy: 43 &nbsp;|&nbsp; 🟡 Medium: 77 &nbsp;|&nbsp; 🔴 Hard: 13
 
 _Auto-generated. Do not edit by hand — it will be overwritten on the next sync._
 
@@ -143,6 +143,7 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | 5 | [Party in Town](party-in-town3951/) | Medium | python |
 | 6 | [Path Exists Between Two Vertices](path-exists/) | Easy | python |
 | 7 | [Shortest Safe Route in Grid](find-shortest-safe-route-in-a-matrix/) | Medium | python |
+| 8 | [Undirected Graph Cycle](detect-cycle-in-an-undirected-graph/) | Medium | python |
 
 ## Disjoint Set
 
@@ -210,7 +211,8 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | 11 | [Path Exists Between Two Vertices](path-exists/) | Easy | python |
 | 12 | [Shortest Path From 1 To n](shortest-path-from-1-to-n0156/) | Easy | python |
 | 13 | [Shortest Safe Route in Grid](find-shortest-safe-route-in-a-matrix/) | Medium | python |
-| 14 | [Your Social Network](your-social-network0328/) | Medium | python |
+| 14 | [Undirected Graph Cycle](detect-cycle-in-an-undirected-graph/) | Medium | python |
+| 15 | [Your Social Network](your-social-network0328/) | Medium | python |
 
 ## Greedy
 
@@ -524,6 +526,7 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | # | My Solution | Difficulty | Language |
 |---|---|---|---|
 | 1 | [Count Tree Paths With Limited Max Edge Weight](possible-paths--141628/) | Hard | python |
+| 2 | [Undirected Graph Cycle](detect-cycle-in-an-undirected-graph/) | Medium | python |
 
 ## Uncategorized
 
