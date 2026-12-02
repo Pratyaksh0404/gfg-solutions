@@ -1,6 +1,6 @@
 # Solutions
 
-**Total solved:** 151 &nbsp;|&nbsp; 🟢 Easy: 43 &nbsp;|&nbsp; 🟡 Medium: 77 &nbsp;|&nbsp; 🔴 Hard: 13
+**Total solved:** 152 &nbsp;|&nbsp; 🟢 Easy: 43 &nbsp;|&nbsp; 🟡 Medium: 78 &nbsp;|&nbsp; 🔴 Hard: 13
 
 _Auto-generated. Do not edit by hand — it will be overwritten on the next sync._
 
@@ -62,9 +62,10 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 
 | # | My Solution | Difficulty | Language |
 |---|---|---|---|
-| 1 | [Min Steps by Knight](steps-by-knight5927/) | Medium | python |
-| 2 | [Minimum Edges Between Two Vertices](minimum-number-of-edges-between-two-vertices/) | Easy | python |
-| 3 | [Path Exists Between Two Vertices](path-exists/) | Easy | python |
+| 1 | [Bipartite Graph](bipartite-graph/) | Medium | python |
+| 2 | [Min Steps by Knight](steps-by-knight5927/) | Medium | python |
+| 3 | [Minimum Edges Between Two Vertices](minimum-number-of-edges-between-two-vertices/) | Easy | python |
+| 4 | [Path Exists Between Two Vertices](path-exists/) | Easy | python |
 
 ## Binary Representation
 
@@ -136,14 +137,15 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 
 | # | My Solution | Difficulty | Language |
 |---|---|---|---|
-| 1 | [Count Indices That Escape the Array](good-stones--170647/) | Medium | python |
-| 2 | [Count Paths Between Two Vertices](possible-paths-between-2-vertices-1587115620/) | Medium | python |
-| 3 | [Minimum Edges Between Two Vertices](minimum-number-of-edges-between-two-vertices/) | Easy | python |
-| 4 | [Minimum Time to Finish Project](project-manager--141631/) | Medium | python |
-| 5 | [Party in Town](party-in-town3951/) | Medium | python |
-| 6 | [Path Exists Between Two Vertices](path-exists/) | Easy | python |
-| 7 | [Shortest Safe Route in Grid](find-shortest-safe-route-in-a-matrix/) | Medium | python |
-| 8 | [Undirected Graph Cycle](detect-cycle-in-an-undirected-graph/) | Medium | python |
+| 1 | [Bipartite Graph](bipartite-graph/) | Medium | python |
+| 2 | [Count Indices That Escape the Array](good-stones--170647/) | Medium | python |
+| 3 | [Count Paths Between Two Vertices](possible-paths-between-2-vertices-1587115620/) | Medium | python |
+| 4 | [Minimum Edges Between Two Vertices](minimum-number-of-edges-between-two-vertices/) | Easy | python |
+| 5 | [Minimum Time to Finish Project](project-manager--141631/) | Medium | python |
+| 6 | [Party in Town](party-in-town3951/) | Medium | python |
+| 7 | [Path Exists Between Two Vertices](path-exists/) | Easy | python |
+| 8 | [Shortest Safe Route in Grid](find-shortest-safe-route-in-a-matrix/) | Medium | python |
+| 9 | [Undirected Graph Cycle](detect-cycle-in-an-undirected-graph/) | Medium | python |
 
 ## Disjoint Set
 
@@ -198,21 +200,22 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 
 | # | My Solution | Difficulty | Language |
 |---|---|---|---|
-| 1 | [Count Edges in Graph](count-number-of-edges-in-an-undirected-graph/) | Easy | python |
-| 2 | [Count Indices That Escape the Array](good-stones--170647/) | Medium | python |
-| 3 | [Count Paths Between Two Vertices](possible-paths-between-2-vertices-1587115620/) | Medium | python |
-| 4 | [Largest Sum Cycle](largest-sum-cycle--170645/) | Hard | python |
-| 5 | [Min Edge Movements to Connect a Graph](connecting-the-graph/) | Medium | python |
-| 6 | [Min Edge Reversals for Path](minimum-edges/) | Medium | python |
-| 7 | [Min Steps by Knight](steps-by-knight5927/) | Medium | python |
-| 8 | [Minimum Edges Between Two Vertices](minimum-number-of-edges-between-two-vertices/) | Easy | python |
-| 9 | [Minimum Time to Finish Project](project-manager--141631/) | Medium | python |
-| 10 | [Negative Weight Cycle](negative-weight-cycle3504/) | Medium | python |
-| 11 | [Path Exists Between Two Vertices](path-exists/) | Easy | python |
-| 12 | [Shortest Path From 1 To n](shortest-path-from-1-to-n0156/) | Easy | python |
-| 13 | [Shortest Safe Route in Grid](find-shortest-safe-route-in-a-matrix/) | Medium | python |
-| 14 | [Undirected Graph Cycle](detect-cycle-in-an-undirected-graph/) | Medium | python |
-| 15 | [Your Social Network](your-social-network0328/) | Medium | python |
+| 1 | [Bipartite Graph](bipartite-graph/) | Medium | python |
+| 2 | [Count Edges in Graph](count-number-of-edges-in-an-undirected-graph/) | Easy | python |
+| 3 | [Count Indices That Escape the Array](good-stones--170647/) | Medium | python |
+| 4 | [Count Paths Between Two Vertices](possible-paths-between-2-vertices-1587115620/) | Medium | python |
+| 5 | [Largest Sum Cycle](largest-sum-cycle--170645/) | Hard | python |
+| 6 | [Min Edge Movements to Connect a Graph](connecting-the-graph/) | Medium | python |
+| 7 | [Min Edge Reversals for Path](minimum-edges/) | Medium | python |
+| 8 | [Min Steps by Knight](steps-by-knight5927/) | Medium | python |
+| 9 | [Minimum Edges Between Two Vertices](minimum-number-of-edges-between-two-vertices/) | Easy | python |
+| 10 | [Minimum Time to Finish Project](project-manager--141631/) | Medium | python |
+| 11 | [Negative Weight Cycle](negative-weight-cycle3504/) | Medium | python |
+| 12 | [Path Exists Between Two Vertices](path-exists/) | Easy | python |
+| 13 | [Shortest Path From 1 To n](shortest-path-from-1-to-n0156/) | Easy | python |
+| 14 | [Shortest Safe Route in Grid](find-shortest-safe-route-in-a-matrix/) | Medium | python |
+| 15 | [Undirected Graph Cycle](detect-cycle-in-an-undirected-graph/) | Medium | python |
+| 16 | [Your Social Network](your-social-network0328/) | Medium | python |
 
 ## Greedy
 
