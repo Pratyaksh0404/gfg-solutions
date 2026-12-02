@@ -1777,5 +1777,18 @@
       "Graph",
       "union-find"
     ]
+  },
+  {
+    "slug": "bipartite-graph",
+    "title": "Bipartite Graph",
+    "difficulty": "Medium",
+    "language": "python",
+    "path": "bipartite-graph/",
+    "url": "https://www.geeksforgeeks.org/problems/bipartite-graph/1",
+    "topics": [
+      "DFS",
+      "Graph",
+      "BFS"
+    ]
   }
 ]
