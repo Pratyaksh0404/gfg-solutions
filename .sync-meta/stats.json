@@ -1790,5 +1790,16 @@
       "Graph",
       "BFS"
     ]
+  },
+  {
+    "slug": "m-coloring-problem-1587115620",
+    "title": "M-Coloring Problem",
+    "difficulty": "Medium",
+    "language": "python",
+    "path": "m-coloring-problem-1587115620/",
+    "url": "https://www.geeksforgeeks.org/problems/m-coloring-problem-1587115620/1",
+    "topics": [
+      "Backtracking"
+    ]
   }
 ]
