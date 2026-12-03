@@ -1,6 +1,6 @@
 # Solutions
 
-**Total solved:** 152 &nbsp;|&nbsp; 🟢 Easy: 43 &nbsp;|&nbsp; 🟡 Medium: 78 &nbsp;|&nbsp; 🔴 Hard: 13
+**Total solved:** 153 &nbsp;|&nbsp; 🟢 Easy: 43 &nbsp;|&nbsp; 🟡 Medium: 79 &nbsp;|&nbsp; 🔴 Hard: 13
 
 _Auto-generated. Do not edit by hand — it will be overwritten on the next sync._
 
@@ -57,6 +57,7 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | # | My Solution | Difficulty | Language |
 |---|---|---|---|
 | 1 | [Largest Sum Cycle](largest-sum-cycle--170645/) | Hard | python |
+| 2 | [M-Coloring Problem](m-coloring-problem-1587115620/) | Medium | python |
 
 ## BFS
 
