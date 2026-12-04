@@ -1801,5 +1801,16 @@
     "topics": [
       "Backtracking"
     ]
+  },
+  {
+    "slug": "detect-cycle-in-a-directed-graph",
+    "title": "Directed Graph Cycle",
+    "difficulty": "Medium",
+    "language": "python",
+    "path": "detect-cycle-in-a-directed-graph/",
+    "url": "https://www.geeksforgeeks.org/problems/detect-cycle-in-a-directed-graph/1",
+    "topics": [
+      "Graph"
+    ]
   }
 ]
