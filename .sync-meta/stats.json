@@ -1812,5 +1812,16 @@
     "topics": [
       "Graph"
     ]
+  },
+  {
+    "slug": "strongly-connected-components-kosarajus-algo",
+    "title": "Count Strongly Connected Components",
+    "difficulty": "Medium",
+    "language": "python",
+    "path": "strongly-connected-components-kosarajus-algo/",
+    "url": "https://www.geeksforgeeks.org/problems/strongly-connected-components-kosarajus-algo/1",
+    "topics": [
+      "Graph"
+    ]
   }
 ]
