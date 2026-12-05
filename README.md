@@ -1,6 +1,6 @@
 # Solutions
 
-**Total solved:** 154 &nbsp;|&nbsp; 🟢 Easy: 43 &nbsp;|&nbsp; 🟡 Medium: 80 &nbsp;|&nbsp; 🔴 Hard: 13
+**Total solved:** 155 &nbsp;|&nbsp; 🟢 Easy: 43 &nbsp;|&nbsp; 🟡 Medium: 81 &nbsp;|&nbsp; 🔴 Hard: 13
 
 _Auto-generated. Do not edit by hand — it will be overwritten on the next sync._
 
@@ -205,19 +205,20 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | 2 | [Count Edges in Graph](count-number-of-edges-in-an-undirected-graph/) | Easy | python |
 | 3 | [Count Indices That Escape the Array](good-stones--170647/) | Medium | python |
 | 4 | [Count Paths Between Two Vertices](possible-paths-between-2-vertices-1587115620/) | Medium | python |
-| 5 | [Directed Graph Cycle](detect-cycle-in-a-directed-graph/) | Medium | python |
-| 6 | [Largest Sum Cycle](largest-sum-cycle--170645/) | Hard | python |
-| 7 | [Min Edge Movements to Connect a Graph](connecting-the-graph/) | Medium | python |
-| 8 | [Min Edge Reversals for Path](minimum-edges/) | Medium | python |
-| 9 | [Min Steps by Knight](steps-by-knight5927/) | Medium | python |
-| 10 | [Minimum Edges Between Two Vertices](minimum-number-of-edges-between-two-vertices/) | Easy | python |
-| 11 | [Minimum Time to Finish Project](project-manager--141631/) | Medium | python |
-| 12 | [Negative Weight Cycle](negative-weight-cycle3504/) | Medium | python |
-| 13 | [Path Exists Between Two Vertices](path-exists/) | Easy | python |
-| 14 | [Shortest Path From 1 To n](shortest-path-from-1-to-n0156/) | Easy | python |
-| 15 | [Shortest Safe Route in Grid](find-shortest-safe-route-in-a-matrix/) | Medium | python |
-| 16 | [Undirected Graph Cycle](detect-cycle-in-an-undirected-graph/) | Medium | python |
-| 17 | [Your Social Network](your-social-network0328/) | Medium | python |
+| 5 | [Count Strongly Connected Components](strongly-connected-components-kosarajus-algo/) | Medium | python |
+| 6 | [Directed Graph Cycle](detect-cycle-in-a-directed-graph/) | Medium | python |
+| 7 | [Largest Sum Cycle](largest-sum-cycle--170645/) | Hard | python |
+| 8 | [Min Edge Movements to Connect a Graph](connecting-the-graph/) | Medium | python |
+| 9 | [Min Edge Reversals for Path](minimum-edges/) | Medium | python |
+| 10 | [Min Steps by Knight](steps-by-knight5927/) | Medium | python |
+| 11 | [Minimum Edges Between Two Vertices](minimum-number-of-edges-between-two-vertices/) | Easy | python |
+| 12 | [Minimum Time to Finish Project](project-manager--141631/) | Medium | python |
+| 13 | [Negative Weight Cycle](negative-weight-cycle3504/) | Medium | python |
+| 14 | [Path Exists Between Two Vertices](path-exists/) | Easy | python |
+| 15 | [Shortest Path From 1 To n](shortest-path-from-1-to-n0156/) | Easy | python |
+| 16 | [Shortest Safe Route in Grid](find-shortest-safe-route-in-a-matrix/) | Medium | python |
+| 17 | [Undirected Graph Cycle](detect-cycle-in-an-undirected-graph/) | Medium | python |
+| 18 | [Your Social Network](your-social-network0328/) | Medium | python |
 
 ## Greedy
 
