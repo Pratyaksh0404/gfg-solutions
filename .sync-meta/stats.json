@@ -1823,5 +1823,19 @@
     "topics": [
       "Graph"
     ]
+  },
+  {
+    "slug": "ancestor-nodes-in-dag",
+    "title": "Ancestor Nodes in DAG",
+    "difficulty": "Medium",
+    "language": "python",
+    "path": "ancestor-nodes-in-dag/",
+    "url": "https://www.geeksforgeeks.org/problems/ancestor-nodes-in-dag/1",
+    "topics": [
+      "Graph",
+      "DFS",
+      "Topological Sort",
+      "BFS"
+    ]
   }
 ]
