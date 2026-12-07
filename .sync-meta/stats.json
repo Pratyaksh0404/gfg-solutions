@@ -1837,5 +1837,19 @@
       "Topological Sort",
       "BFS"
     ]
+  },
+  {
+    "slug": "shortest-path-with-at-most-k-nodes",
+    "title": "Shortest Path with at most k Nodes",
+    "difficulty": "Medium",
+    "language": "python",
+    "path": "shortest-path-with-at-most-k-nodes/",
+    "url": "https://www.geeksforgeeks.org/problems/shortest-path-with-at-most-k-nodes/1",
+    "topics": [
+      "Graph",
+      "Shortest Path",
+      "BFS",
+      "Queue"
+    ]
   }
 ]
