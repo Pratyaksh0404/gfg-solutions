@@ -1,6 +1,6 @@
 # Solutions
 
-**Total solved:** 157 &nbsp;|&nbsp; 🟢 Easy: 43 &nbsp;|&nbsp; 🟡 Medium: 83 &nbsp;|&nbsp; 🔴 Hard: 13
+**Total solved:** 158 &nbsp;|&nbsp; 🟢 Easy: 43 &nbsp;|&nbsp; 🟡 Medium: 84 &nbsp;|&nbsp; 🔴 Hard: 13
 
 _Auto-generated. Do not edit by hand — it will be overwritten on the next sync._
 
@@ -216,14 +216,15 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | 10 | [Min Edge Reversals for Path](minimum-edges/) | Medium | python |
 | 11 | [Min Steps by Knight](steps-by-knight5927/) | Medium | python |
 | 12 | [Minimum Edges Between Two Vertices](minimum-number-of-edges-between-two-vertices/) | Easy | python |
-| 13 | [Minimum Time to Finish Project](project-manager--141631/) | Medium | python |
-| 14 | [Negative Weight Cycle](negative-weight-cycle3504/) | Medium | python |
-| 15 | [Path Exists Between Two Vertices](path-exists/) | Easy | python |
-| 16 | [Shortest Path From 1 To n](shortest-path-from-1-to-n0156/) | Easy | python |
-| 17 | [Shortest Path with at most k Nodes](shortest-path-with-at-most-k-nodes/) | Medium | python |
-| 18 | [Shortest Safe Route in Grid](find-shortest-safe-route-in-a-matrix/) | Medium | python |
-| 19 | [Undirected Graph Cycle](detect-cycle-in-an-undirected-graph/) | Medium | python |
-| 20 | [Your Social Network](your-social-network0328/) | Medium | python |
+| 13 | [Minimum Spanning Tree](minimum-spanning-tree/) | Medium | python |
+| 14 | [Minimum Time to Finish Project](project-manager--141631/) | Medium | python |
+| 15 | [Negative Weight Cycle](negative-weight-cycle3504/) | Medium | python |
+| 16 | [Path Exists Between Two Vertices](path-exists/) | Easy | python |
+| 17 | [Shortest Path From 1 To n](shortest-path-from-1-to-n0156/) | Easy | python |
+| 18 | [Shortest Path with at most k Nodes](shortest-path-with-at-most-k-nodes/) | Medium | python |
+| 19 | [Shortest Safe Route in Grid](find-shortest-safe-route-in-a-matrix/) | Medium | python |
+| 20 | [Undirected Graph Cycle](detect-cycle-in-an-undirected-graph/) | Medium | python |
+| 21 | [Your Social Network](your-social-network0328/) | Medium | python |
 
 ## Greedy
 
@@ -238,7 +239,8 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | 7 | [Max Equal Sum in 3 Stacks](find-maximum-equal-sum-of-three-stacks/) | Medium | python |
 | 8 | [Minimum Operations to Reach n](find-optimum-operation4504/) | Easy | python |
 | 9 | [Minimum Platforms](minimum-platforms-1587115620/) | Medium | python |
-| 10 | [Shop in Candy Store](shop-in-candy-store1145/) | Easy | python |
+| 10 | [Minimum Spanning Tree](minimum-spanning-tree/) | Medium | python |
+| 11 | [Shop in Candy Store](shop-in-candy-store1145/) | Easy | python |
 
 ## Hash
 
