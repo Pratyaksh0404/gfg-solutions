@@ -1,6 +1,6 @@
 # Solutions
 
-**Total solved:** 156 &nbsp;|&nbsp; 🟢 Easy: 43 &nbsp;|&nbsp; 🟡 Medium: 82 &nbsp;|&nbsp; 🔴 Hard: 13
+**Total solved:** 157 &nbsp;|&nbsp; 🟢 Easy: 43 &nbsp;|&nbsp; 🟡 Medium: 83 &nbsp;|&nbsp; 🔴 Hard: 13
 
 _Auto-generated. Do not edit by hand — it will be overwritten on the next sync._
 
@@ -68,6 +68,7 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | 3 | [Min Steps by Knight](steps-by-knight5927/) | Medium | python |
 | 4 | [Minimum Edges Between Two Vertices](minimum-number-of-edges-between-two-vertices/) | Easy | python |
 | 5 | [Path Exists Between Two Vertices](path-exists/) | Easy | python |
+| 6 | [Shortest Path with at most k Nodes](shortest-path-with-at-most-k-nodes/) | Medium | python |
 
 ## Binary Representation
 
@@ -219,9 +220,10 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | 14 | [Negative Weight Cycle](negative-weight-cycle3504/) | Medium | python |
 | 15 | [Path Exists Between Two Vertices](path-exists/) | Easy | python |
 | 16 | [Shortest Path From 1 To n](shortest-path-from-1-to-n0156/) | Easy | python |
-| 17 | [Shortest Safe Route in Grid](find-shortest-safe-route-in-a-matrix/) | Medium | python |
-| 18 | [Undirected Graph Cycle](detect-cycle-in-an-undirected-graph/) | Medium | python |
-| 19 | [Your Social Network](your-social-network0328/) | Medium | python |
+| 17 | [Shortest Path with at most k Nodes](shortest-path-with-at-most-k-nodes/) | Medium | python |
+| 18 | [Shortest Safe Route in Grid](find-shortest-safe-route-in-a-matrix/) | Medium | python |
+| 19 | [Undirected Graph Cycle](detect-cycle-in-an-undirected-graph/) | Medium | python |
+| 20 | [Your Social Network](your-social-network0328/) | Medium | python |
 
 ## Greedy
 
@@ -400,6 +402,7 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | # | My Solution | Difficulty | Language |
 |---|---|---|---|
 | 1 | [Min Steps by Knight](steps-by-knight5927/) | Medium | python |
+| 2 | [Shortest Path with at most k Nodes](shortest-path-with-at-most-k-nodes/) | Medium | python |
 
 ## Recursion
 
@@ -429,6 +432,7 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | # | My Solution | Difficulty | Language |
 |---|---|---|---|
 | 1 | [Shortest Path From 1 To n](shortest-path-from-1-to-n0156/) | Easy | python |
+| 2 | [Shortest Path with at most k Nodes](shortest-path-with-at-most-k-nodes/) | Medium | python |
 
 ## sliding-window
 
