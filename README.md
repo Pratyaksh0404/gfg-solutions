@@ -1,6 +1,6 @@
 # Solutions
 
-**Total solved:** 158 &nbsp;|&nbsp; 🟢 Easy: 43 &nbsp;|&nbsp; 🟡 Medium: 84 &nbsp;|&nbsp; 🔴 Hard: 13
+**Total solved:** 159 &nbsp;|&nbsp; 🟢 Easy: 43 &nbsp;|&nbsp; 🟡 Medium: 84 &nbsp;|&nbsp; 🔴 Hard: 14
 
 _Auto-generated. Do not edit by hand — it will be overwritten on the next sync._
 
@@ -218,13 +218,14 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | 12 | [Minimum Edges Between Two Vertices](minimum-number-of-edges-between-two-vertices/) | Easy | python |
 | 13 | [Minimum Spanning Tree](minimum-spanning-tree/) | Medium | python |
 | 14 | [Minimum Time to Finish Project](project-manager--141631/) | Medium | python |
-| 15 | [Negative Weight Cycle](negative-weight-cycle3504/) | Medium | python |
-| 16 | [Path Exists Between Two Vertices](path-exists/) | Easy | python |
-| 17 | [Shortest Path From 1 To n](shortest-path-from-1-to-n0156/) | Easy | python |
-| 18 | [Shortest Path with at most k Nodes](shortest-path-with-at-most-k-nodes/) | Medium | python |
-| 19 | [Shortest Safe Route in Grid](find-shortest-safe-route-in-a-matrix/) | Medium | python |
-| 20 | [Undirected Graph Cycle](detect-cycle-in-an-undirected-graph/) | Medium | python |
-| 21 | [Your Social Network](your-social-network0328/) | Medium | python |
+| 15 | [Minimum Weight Cycle](minimum-weight-cycle/) | Hard | python |
+| 16 | [Negative Weight Cycle](negative-weight-cycle3504/) | Medium | python |
+| 17 | [Path Exists Between Two Vertices](path-exists/) | Easy | python |
+| 18 | [Shortest Path From 1 To n](shortest-path-from-1-to-n0156/) | Easy | python |
+| 19 | [Shortest Path with at most k Nodes](shortest-path-with-at-most-k-nodes/) | Medium | python |
+| 20 | [Shortest Safe Route in Grid](find-shortest-safe-route-in-a-matrix/) | Medium | python |
+| 21 | [Undirected Graph Cycle](detect-cycle-in-an-undirected-graph/) | Medium | python |
+| 22 | [Your Social Network](your-social-network0328/) | Medium | python |
 
 ## Greedy
 
