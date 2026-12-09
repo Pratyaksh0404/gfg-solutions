@@ -1863,5 +1863,16 @@
       "Greedy",
       "Graph"
     ]
+  },
+  {
+    "slug": "minimum-weight-cycle",
+    "title": "Minimum Weight Cycle",
+    "difficulty": "Hard",
+    "language": "python",
+    "path": "minimum-weight-cycle/",
+    "url": "https://www.geeksforgeeks.org/problems/minimum-weight-cycle/1",
+    "topics": [
+      "Graph"
+    ]
   }
 ]
