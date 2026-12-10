@@ -1,6 +1,6 @@
 # Solutions
 
-**Total solved:** 159 &nbsp;|&nbsp; 🟢 Easy: 43 &nbsp;|&nbsp; 🟡 Medium: 84 &nbsp;|&nbsp; 🔴 Hard: 14
+**Total solved:** 160 &nbsp;|&nbsp; 🟢 Easy: 43 &nbsp;|&nbsp; 🟡 Medium: 84 &nbsp;|&nbsp; 🔴 Hard: 15
 
 _Auto-generated. Do not edit by hand — it will be overwritten on the next sync._
 
@@ -68,7 +68,8 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | 3 | [Min Steps by Knight](steps-by-knight5927/) | Medium | python |
 | 4 | [Minimum Edges Between Two Vertices](minimum-number-of-edges-between-two-vertices/) | Easy | python |
 | 5 | [Path Exists Between Two Vertices](path-exists/) | Easy | python |
-| 6 | [Shortest Path with at most k Nodes](shortest-path-with-at-most-k-nodes/) | Medium | python |
+| 6 | [Shortest Cycle](shortest-cycle/) | Hard | python |
+| 7 | [Shortest Path with at most k Nodes](shortest-path-with-at-most-k-nodes/) | Medium | python |
 
 ## Binary Representation
 
@@ -148,8 +149,9 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | 6 | [Minimum Time to Finish Project](project-manager--141631/) | Medium | python |
 | 7 | [Party in Town](party-in-town3951/) | Medium | python |
 | 8 | [Path Exists Between Two Vertices](path-exists/) | Easy | python |
-| 9 | [Shortest Safe Route in Grid](find-shortest-safe-route-in-a-matrix/) | Medium | python |
-| 10 | [Undirected Graph Cycle](detect-cycle-in-an-undirected-graph/) | Medium | python |
+| 9 | [Shortest Cycle](shortest-cycle/) | Hard | python |
+| 10 | [Shortest Safe Route in Grid](find-shortest-safe-route-in-a-matrix/) | Medium | python |
+| 11 | [Undirected Graph Cycle](detect-cycle-in-an-undirected-graph/) | Medium | python |
 
 ## Disjoint Set
 
@@ -221,11 +223,12 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | 15 | [Minimum Weight Cycle](minimum-weight-cycle/) | Hard | python |
 | 16 | [Negative Weight Cycle](negative-weight-cycle3504/) | Medium | python |
 | 17 | [Path Exists Between Two Vertices](path-exists/) | Easy | python |
-| 18 | [Shortest Path From 1 To n](shortest-path-from-1-to-n0156/) | Easy | python |
-| 19 | [Shortest Path with at most k Nodes](shortest-path-with-at-most-k-nodes/) | Medium | python |
-| 20 | [Shortest Safe Route in Grid](find-shortest-safe-route-in-a-matrix/) | Medium | python |
-| 21 | [Undirected Graph Cycle](detect-cycle-in-an-undirected-graph/) | Medium | python |
-| 22 | [Your Social Network](your-social-network0328/) | Medium | python |
+| 18 | [Shortest Cycle](shortest-cycle/) | Hard | python |
+| 19 | [Shortest Path From 1 To n](shortest-path-from-1-to-n0156/) | Easy | python |
+| 20 | [Shortest Path with at most k Nodes](shortest-path-with-at-most-k-nodes/) | Medium | python |
+| 21 | [Shortest Safe Route in Grid](find-shortest-safe-route-in-a-matrix/) | Medium | python |
+| 22 | [Undirected Graph Cycle](detect-cycle-in-an-undirected-graph/) | Medium | python |
+| 23 | [Your Social Network](your-social-network0328/) | Medium | python |
 
 ## Greedy
 
