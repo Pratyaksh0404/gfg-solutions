@@ -1874,5 +1874,18 @@
     "topics": [
       "Graph"
     ]
+  },
+  {
+    "slug": "shortest-cycle",
+    "title": "Shortest Cycle",
+    "difficulty": "Hard",
+    "language": "python",
+    "path": "shortest-cycle/",
+    "url": "https://www.geeksforgeeks.org/problems/shortest-cycle/1",
+    "topics": [
+      "Graph",
+      "DFS",
+      "BFS"
+    ]
   }
 ]
