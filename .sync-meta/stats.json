@@ -1887,5 +1887,17 @@
       "DFS",
       "BFS"
     ]
+  },
+  {
+    "slug": "diameter-of-a-graph",
+    "title": "Graph Diameter",
+    "difficulty": "Medium",
+    "language": "python",
+    "path": "diameter-of-a-graph/",
+    "url": "https://www.geeksforgeeks.org/problems/diameter-of-a-graph/1",
+    "topics": [
+      "Graph",
+      "DFS"
+    ]
   }
 ]
