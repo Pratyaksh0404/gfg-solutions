@@ -1899,5 +1899,18 @@
       "Graph",
       "DFS"
     ]
+  },
+  {
+    "slug": "minimum-height-roots",
+    "title": "Minimum Height Roots",
+    "difficulty": "Medium",
+    "language": "python",
+    "path": "minimum-height-roots/",
+    "url": "https://www.geeksforgeeks.org/problems/minimum-height-roots/1",
+    "topics": [
+      "Graph",
+      "Topological Sort",
+      "BFS"
+    ]
   }
 ]
