@@ -1,6 +1,6 @@
 # Solutions
 
-**Total solved:** 161 &nbsp;|&nbsp; 🟢 Easy: 43 &nbsp;|&nbsp; 🟡 Medium: 85 &nbsp;|&nbsp; 🔴 Hard: 15
+**Total solved:** 162 &nbsp;|&nbsp; 🟢 Easy: 43 &nbsp;|&nbsp; 🟡 Medium: 86 &nbsp;|&nbsp; 🔴 Hard: 15
 
 _Auto-generated. Do not edit by hand — it will be overwritten on the next sync._
 
@@ -67,9 +67,10 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | 2 | [Bipartite Graph](bipartite-graph/) | Medium | python |
 | 3 | [Min Steps by Knight](steps-by-knight5927/) | Medium | python |
 | 4 | [Minimum Edges Between Two Vertices](minimum-number-of-edges-between-two-vertices/) | Easy | python |
-| 5 | [Path Exists Between Two Vertices](path-exists/) | Easy | python |
-| 6 | [Shortest Cycle](shortest-cycle/) | Hard | python |
-| 7 | [Shortest Path with at most k Nodes](shortest-path-with-at-most-k-nodes/) | Medium | python |
+| 5 | [Minimum Height Roots](minimum-height-roots/) | Medium | python |
+| 6 | [Path Exists Between Two Vertices](path-exists/) | Easy | python |
+| 7 | [Shortest Cycle](shortest-cycle/) | Hard | python |
+| 8 | [Shortest Path with at most k Nodes](shortest-path-with-at-most-k-nodes/) | Medium | python |
 
 ## Binary Representation
 
@@ -220,17 +221,18 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | 11 | [Min Edge Reversals for Path](minimum-edges/) | Medium | python |
 | 12 | [Min Steps by Knight](steps-by-knight5927/) | Medium | python |
 | 13 | [Minimum Edges Between Two Vertices](minimum-number-of-edges-between-two-vertices/) | Easy | python |
-| 14 | [Minimum Spanning Tree](minimum-spanning-tree/) | Medium | python |
-| 15 | [Minimum Time to Finish Project](project-manager--141631/) | Medium | python |
-| 16 | [Minimum Weight Cycle](minimum-weight-cycle/) | Hard | python |
-| 17 | [Negative Weight Cycle](negative-weight-cycle3504/) | Medium | python |
-| 18 | [Path Exists Between Two Vertices](path-exists/) | Easy | python |
-| 19 | [Shortest Cycle](shortest-cycle/) | Hard | python |
-| 20 | [Shortest Path From 1 To n](shortest-path-from-1-to-n0156/) | Easy | python |
-| 21 | [Shortest Path with at most k Nodes](shortest-path-with-at-most-k-nodes/) | Medium | python |
-| 22 | [Shortest Safe Route in Grid](find-shortest-safe-route-in-a-matrix/) | Medium | python |
-| 23 | [Undirected Graph Cycle](detect-cycle-in-an-undirected-graph/) | Medium | python |
-| 24 | [Your Social Network](your-social-network0328/) | Medium | python |
+| 14 | [Minimum Height Roots](minimum-height-roots/) | Medium | python |
+| 15 | [Minimum Spanning Tree](minimum-spanning-tree/) | Medium | python |
+| 16 | [Minimum Time to Finish Project](project-manager--141631/) | Medium | python |
+| 17 | [Minimum Weight Cycle](minimum-weight-cycle/) | Hard | python |
+| 18 | [Negative Weight Cycle](negative-weight-cycle3504/) | Medium | python |
+| 19 | [Path Exists Between Two Vertices](path-exists/) | Easy | python |
+| 20 | [Shortest Cycle](shortest-cycle/) | Hard | python |
+| 21 | [Shortest Path From 1 To n](shortest-path-from-1-to-n0156/) | Easy | python |
+| 22 | [Shortest Path with at most k Nodes](shortest-path-with-at-most-k-nodes/) | Medium | python |
+| 23 | [Shortest Safe Route in Grid](find-shortest-safe-route-in-a-matrix/) | Medium | python |
+| 24 | [Undirected Graph Cycle](detect-cycle-in-an-undirected-graph/) | Medium | python |
+| 25 | [Your Social Network](your-social-network0328/) | Medium | python |
 
 ## Greedy
 
@@ -516,6 +518,7 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | # | My Solution | Difficulty | Language |
 |---|---|---|---|
 | 1 | [Ancestor Nodes in DAG](ancestor-nodes-in-dag/) | Medium | python |
+| 2 | [Minimum Height Roots](minimum-height-roots/) | Medium | python |
 
 ## Traversal
 
