@@ -1912,5 +1912,18 @@
       "Topological Sort",
       "BFS"
     ]
+  },
+  {
+    "slug": "length-of-longest-cycle-in-a-graph",
+    "title": "Longest Cycle in Special Graph",
+    "difficulty": "Hard",
+    "language": "python",
+    "path": "length-of-longest-cycle-in-a-graph/",
+    "url": "https://www.geeksforgeeks.org/problems/length-of-longest-cycle-in-a-graph/1",
+    "topics": [
+      "Graph",
+      "DFS",
+      "BFS"
+    ]
   }
 ]
