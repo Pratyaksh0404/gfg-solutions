@@ -1,6 +1,6 @@
 # Solutions
 
-**Total solved:** 163 &nbsp;|&nbsp; 🟢 Easy: 43 &nbsp;|&nbsp; 🟡 Medium: 86 &nbsp;|&nbsp; 🔴 Hard: 16
+**Total solved:** 164 &nbsp;|&nbsp; 🟢 Easy: 43 &nbsp;|&nbsp; 🟡 Medium: 86 &nbsp;|&nbsp; 🔴 Hard: 17
 
 _Auto-generated. Do not edit by hand — it will be overwritten on the next sync._
 
@@ -70,8 +70,9 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | 5 | [Minimum Edges Between Two Vertices](minimum-number-of-edges-between-two-vertices/) | Easy | python |
 | 6 | [Minimum Height Roots](minimum-height-roots/) | Medium | python |
 | 7 | [Path Exists Between Two Vertices](path-exists/) | Easy | python |
-| 8 | [Shortest Cycle](shortest-cycle/) | Hard | python |
-| 9 | [Shortest Path with at most k Nodes](shortest-path-with-at-most-k-nodes/) | Medium | python |
+| 8 | [Reachable Rooms](kill-captain-america0228/) | Hard | python |
+| 9 | [Shortest Cycle](shortest-cycle/) | Hard | python |
+| 10 | [Shortest Path with at most k Nodes](shortest-path-with-at-most-k-nodes/) | Medium | python |
 
 ## Binary Representation
 
@@ -153,9 +154,10 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | 8 | [Minimum Time to Finish Project](project-manager--141631/) | Medium | python |
 | 9 | [Party in Town](party-in-town3951/) | Medium | python |
 | 10 | [Path Exists Between Two Vertices](path-exists/) | Easy | python |
-| 11 | [Shortest Cycle](shortest-cycle/) | Hard | python |
-| 12 | [Shortest Safe Route in Grid](find-shortest-safe-route-in-a-matrix/) | Medium | python |
-| 13 | [Undirected Graph Cycle](detect-cycle-in-an-undirected-graph/) | Medium | python |
+| 11 | [Reachable Rooms](kill-captain-america0228/) | Hard | python |
+| 12 | [Shortest Cycle](shortest-cycle/) | Hard | python |
+| 13 | [Shortest Safe Route in Grid](find-shortest-safe-route-in-a-matrix/) | Medium | python |
+| 14 | [Undirected Graph Cycle](detect-cycle-in-an-undirected-graph/) | Medium | python |
 
 ## Disjoint Set
 
@@ -230,12 +232,13 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | 18 | [Minimum Weight Cycle](minimum-weight-cycle/) | Hard | python |
 | 19 | [Negative Weight Cycle](negative-weight-cycle3504/) | Medium | python |
 | 20 | [Path Exists Between Two Vertices](path-exists/) | Easy | python |
-| 21 | [Shortest Cycle](shortest-cycle/) | Hard | python |
-| 22 | [Shortest Path From 1 To n](shortest-path-from-1-to-n0156/) | Easy | python |
-| 23 | [Shortest Path with at most k Nodes](shortest-path-with-at-most-k-nodes/) | Medium | python |
-| 24 | [Shortest Safe Route in Grid](find-shortest-safe-route-in-a-matrix/) | Medium | python |
-| 25 | [Undirected Graph Cycle](detect-cycle-in-an-undirected-graph/) | Medium | python |
-| 26 | [Your Social Network](your-social-network0328/) | Medium | python |
+| 21 | [Reachable Rooms](kill-captain-america0228/) | Hard | python |
+| 22 | [Shortest Cycle](shortest-cycle/) | Hard | python |
+| 23 | [Shortest Path From 1 To n](shortest-path-from-1-to-n0156/) | Easy | python |
+| 24 | [Shortest Path with at most k Nodes](shortest-path-with-at-most-k-nodes/) | Medium | python |
+| 25 | [Shortest Safe Route in Grid](find-shortest-safe-route-in-a-matrix/) | Medium | python |
+| 26 | [Undirected Graph Cycle](detect-cycle-in-an-undirected-graph/) | Medium | python |
+| 27 | [Your Social Network](your-social-network0328/) | Medium | python |
 
 ## Greedy
 
