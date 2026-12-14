@@ -1925,5 +1925,18 @@
       "DFS",
       "BFS"
     ]
+  },
+  {
+    "slug": "kill-captain-america0228",
+    "title": "Reachable Rooms",
+    "difficulty": "Hard",
+    "language": "python",
+    "path": "kill-captain-america0228/",
+    "url": "https://www.geeksforgeeks.org/problems/kill-captain-america0228/1",
+    "topics": [
+      "DFS",
+      "Graph",
+      "BFS"
+    ]
   }
 ]
