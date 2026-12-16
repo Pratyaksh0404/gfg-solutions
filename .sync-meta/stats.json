@@ -1950,5 +1950,16 @@
       "Graph",
       "BFS"
     ]
+  },
+  {
+    "slug": "euler-circuit-and-path",
+    "title": "Euler Circuit and Path",
+    "difficulty": "Medium",
+    "language": "python",
+    "path": "euler-circuit-and-path/",
+    "url": "https://www.geeksforgeeks.org/problems/euler-circuit-and-path/1",
+    "topics": [
+      "Graph"
+    ]
   }
 ]
