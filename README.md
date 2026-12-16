@@ -1,6 +1,6 @@
 # Solutions
 
-**Total solved:** 165 &nbsp;|&nbsp; 🟢 Easy: 43 &nbsp;|&nbsp; 🟡 Medium: 87 &nbsp;|&nbsp; 🔴 Hard: 17
+**Total solved:** 166 &nbsp;|&nbsp; 🟢 Easy: 43 &nbsp;|&nbsp; 🟡 Medium: 88 &nbsp;|&nbsp; 🔴 Hard: 17
 
 _Auto-generated. Do not edit by hand — it will be overwritten on the next sync._
 
@@ -220,27 +220,28 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | 5 | [Count Paths Between Two Vertices](possible-paths-between-2-vertices-1587115620/) | Medium | python |
 | 6 | [Count Strongly Connected Components](strongly-connected-components-kosarajus-algo/) | Medium | python |
 | 7 | [Directed Graph Cycle](detect-cycle-in-a-directed-graph/) | Medium | python |
-| 8 | [Graph Diameter](diameter-of-a-graph/) | Medium | python |
-| 9 | [Largest Sum Cycle](largest-sum-cycle--170645/) | Hard | python |
-| 10 | [Level of Node](level-of-nodes-1587115620/) | Medium | python |
-| 11 | [Longest Cycle in Special Graph](length-of-longest-cycle-in-a-graph/) | Hard | python |
-| 12 | [Min Edge Movements to Connect a Graph](connecting-the-graph/) | Medium | python |
-| 13 | [Min Edge Reversals for Path](minimum-edges/) | Medium | python |
-| 14 | [Min Steps by Knight](steps-by-knight5927/) | Medium | python |
-| 15 | [Minimum Edges Between Two Vertices](minimum-number-of-edges-between-two-vertices/) | Easy | python |
-| 16 | [Minimum Height Roots](minimum-height-roots/) | Medium | python |
-| 17 | [Minimum Spanning Tree](minimum-spanning-tree/) | Medium | python |
-| 18 | [Minimum Time to Finish Project](project-manager--141631/) | Medium | python |
-| 19 | [Minimum Weight Cycle](minimum-weight-cycle/) | Hard | python |
-| 20 | [Negative Weight Cycle](negative-weight-cycle3504/) | Medium | python |
-| 21 | [Path Exists Between Two Vertices](path-exists/) | Easy | python |
-| 22 | [Reachable Rooms](kill-captain-america0228/) | Hard | python |
-| 23 | [Shortest Cycle](shortest-cycle/) | Hard | python |
-| 24 | [Shortest Path From 1 To n](shortest-path-from-1-to-n0156/) | Easy | python |
-| 25 | [Shortest Path with at most k Nodes](shortest-path-with-at-most-k-nodes/) | Medium | python |
-| 26 | [Shortest Safe Route in Grid](find-shortest-safe-route-in-a-matrix/) | Medium | python |
-| 27 | [Undirected Graph Cycle](detect-cycle-in-an-undirected-graph/) | Medium | python |
-| 28 | [Your Social Network](your-social-network0328/) | Medium | python |
+| 8 | [Euler Circuit and Path](euler-circuit-and-path/) | Medium | python |
+| 9 | [Graph Diameter](diameter-of-a-graph/) | Medium | python |
+| 10 | [Largest Sum Cycle](largest-sum-cycle--170645/) | Hard | python |
+| 11 | [Level of Node](level-of-nodes-1587115620/) | Medium | python |
+| 12 | [Longest Cycle in Special Graph](length-of-longest-cycle-in-a-graph/) | Hard | python |
+| 13 | [Min Edge Movements to Connect a Graph](connecting-the-graph/) | Medium | python |
+| 14 | [Min Edge Reversals for Path](minimum-edges/) | Medium | python |
+| 15 | [Min Steps by Knight](steps-by-knight5927/) | Medium | python |
+| 16 | [Minimum Edges Between Two Vertices](minimum-number-of-edges-between-two-vertices/) | Easy | python |
+| 17 | [Minimum Height Roots](minimum-height-roots/) | Medium | python |
+| 18 | [Minimum Spanning Tree](minimum-spanning-tree/) | Medium | python |
+| 19 | [Minimum Time to Finish Project](project-manager--141631/) | Medium | python |
+| 20 | [Minimum Weight Cycle](minimum-weight-cycle/) | Hard | python |
+| 21 | [Negative Weight Cycle](negative-weight-cycle3504/) | Medium | python |
+| 22 | [Path Exists Between Two Vertices](path-exists/) | Easy | python |
+| 23 | [Reachable Rooms](kill-captain-america0228/) | Hard | python |
+| 24 | [Shortest Cycle](shortest-cycle/) | Hard | python |
+| 25 | [Shortest Path From 1 To n](shortest-path-from-1-to-n0156/) | Easy | python |
+| 26 | [Shortest Path with at most k Nodes](shortest-path-with-at-most-k-nodes/) | Medium | python |
+| 27 | [Shortest Safe Route in Grid](find-shortest-safe-route-in-a-matrix/) | Medium | python |
+| 28 | [Undirected Graph Cycle](detect-cycle-in-an-undirected-graph/) | Medium | python |
+| 29 | [Your Social Network](your-social-network0328/) | Medium | python |
 
 ## Greedy
 
