@@ -1974,5 +1974,16 @@
       "Graph",
       "Tree"
     ]
+  },
+  {
+    "slug": "shortest-path-in-weighted-undirected-graph",
+    "title": "Shortest Path from Source to Destination",
+    "difficulty": "Medium",
+    "language": "python",
+    "path": "shortest-path-in-weighted-undirected-graph/",
+    "url": "https://www.geeksforgeeks.org/problems/shortest-path-in-weighted-undirected-graph/1",
+    "topics": [
+      "Graph"
+    ]
   }
 ]
