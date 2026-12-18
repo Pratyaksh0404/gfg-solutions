@@ -1,6 +1,6 @@
 # Solutions
 
-**Total solved:** 167 &nbsp;|&nbsp; 🟢 Easy: 43 &nbsp;|&nbsp; 🟡 Medium: 89 &nbsp;|&nbsp; 🔴 Hard: 17
+**Total solved:** 168 &nbsp;|&nbsp; 🟢 Easy: 43 &nbsp;|&nbsp; 🟡 Medium: 90 &nbsp;|&nbsp; 🔴 Hard: 17
 
 _Auto-generated. Do not edit by hand — it will be overwritten on the next sync._
 
@@ -240,10 +240,11 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | 24 | [Reachable Rooms](kill-captain-america0228/) | Hard | python |
 | 25 | [Shortest Cycle](shortest-cycle/) | Hard | python |
 | 26 | [Shortest Path From 1 To n](shortest-path-from-1-to-n0156/) | Easy | python |
-| 27 | [Shortest Path with at most k Nodes](shortest-path-with-at-most-k-nodes/) | Medium | python |
-| 28 | [Shortest Safe Route in Grid](find-shortest-safe-route-in-a-matrix/) | Medium | python |
-| 29 | [Undirected Graph Cycle](detect-cycle-in-an-undirected-graph/) | Medium | python |
-| 30 | [Your Social Network](your-social-network0328/) | Medium | python |
+| 27 | [Shortest Path from Source to Destination](shortest-path-in-weighted-undirected-graph/) | Medium | python |
+| 28 | [Shortest Path with at most k Nodes](shortest-path-with-at-most-k-nodes/) | Medium | python |
+| 29 | [Shortest Safe Route in Grid](find-shortest-safe-route-in-a-matrix/) | Medium | python |
+| 30 | [Undirected Graph Cycle](detect-cycle-in-an-undirected-graph/) | Medium | python |
+| 31 | [Your Social Network](your-social-network0328/) | Medium | python |
 
 ## Greedy
 
