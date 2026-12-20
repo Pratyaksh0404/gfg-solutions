@@ -1,6 +1,6 @@
 # Solutions
 
-**Total solved:** 169 &nbsp;|&nbsp; 🟢 Easy: 43 &nbsp;|&nbsp; 🟡 Medium: 90 &nbsp;|&nbsp; 🔴 Hard: 17
+**Total solved:** 170 &nbsp;|&nbsp; 🟢 Easy: 43 &nbsp;|&nbsp; 🟡 Medium: 91 &nbsp;|&nbsp; 🔴 Hard: 17
 
 _Auto-generated. Do not edit by hand — it will be overwritten on the next sync._
 
@@ -181,21 +181,22 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | 2 | [Count Indices That Escape the Array](good-stones--170647/) | Medium | python |
 | 3 | [Count Palindromic Strings with Constraints](number-of-palindromic-strings2706/) | Medium | python |
 | 4 | [Count Subsequences Divisible by n](number-of-subsequences-in-a-string-divisible-by-n5947/) | Medium | python |
-| 5 | [Longest Increasing Path in Matrix](longest-increasing-path-in-a-matrix/) | Hard | python |
-| 6 | [Max Adjacent Diffs Sum with 1 Replacements](modify-array-to-maximize-sum-of-adjacent-differences1729/) | Medium | python |
-| 7 | [Maximum Height Disc Stack](stacking-up-discs1315/) | Hard | python |
-| 8 | [Maximum Weight Transformation of String](maximum-weight-transformation-of-a-given-string3551/) | Medium | python |
-| 9 | [Min Cost To Make Two Strings Identical](minimum-cost-to-make-two-strings-identical1107/) | Medium | python |
-| 10 | [Minimum Cost for n Characters](minimum-time1238/) | Medium | python |
-| 11 | [Minimum Cost Pizza Selection](pizza-mania0155/) | Medium | python |
-| 12 | [Minimum Cost Selection](buying-vegetables0016/) | Medium | python |
-| 13 | [Minimum Elements Outside Subsequences](minimum-number-of-elements-which-are-not-part-of-increasing-or-decreasing-subsequence2617/) | Hard | python |
-| 14 | [Minimum Moves to Sort Permutation](morning-assembly3038/) | Medium | python |
-| 15 | [Minimum Operations to Reach n](find-optimum-operation4504/) | Easy | python |
-| 16 | [Minimum Sum Subarray](smallest-sum-contiguous-subarray/) | Medium | python |
-| 17 | [Pyramid Array with Reduce Operations](pyramid-form3044/) | Medium | python |
-| 18 | [Sequences where Adjacent Divide](count-in-array2138/) | Medium | python |
-| 19 | [Ways to Reach Origin](paths-to-reach-origin3850/) | Medium | python |
+| 5 | [Longest Common Substring](longest-common-substring1452/) | Medium | python |
+| 6 | [Longest Increasing Path in Matrix](longest-increasing-path-in-a-matrix/) | Hard | python |
+| 7 | [Max Adjacent Diffs Sum with 1 Replacements](modify-array-to-maximize-sum-of-adjacent-differences1729/) | Medium | python |
+| 8 | [Maximum Height Disc Stack](stacking-up-discs1315/) | Hard | python |
+| 9 | [Maximum Weight Transformation of String](maximum-weight-transformation-of-a-given-string3551/) | Medium | python |
+| 10 | [Min Cost To Make Two Strings Identical](minimum-cost-to-make-two-strings-identical1107/) | Medium | python |
+| 11 | [Minimum Cost for n Characters](minimum-time1238/) | Medium | python |
+| 12 | [Minimum Cost Pizza Selection](pizza-mania0155/) | Medium | python |
+| 13 | [Minimum Cost Selection](buying-vegetables0016/) | Medium | python |
+| 14 | [Minimum Elements Outside Subsequences](minimum-number-of-elements-which-are-not-part-of-increasing-or-decreasing-subsequence2617/) | Hard | python |
+| 15 | [Minimum Moves to Sort Permutation](morning-assembly3038/) | Medium | python |
+| 16 | [Minimum Operations to Reach n](find-optimum-operation4504/) | Easy | python |
+| 17 | [Minimum Sum Subarray](smallest-sum-contiguous-subarray/) | Medium | python |
+| 18 | [Pyramid Array with Reduce Operations](pyramid-form3044/) | Medium | python |
+| 19 | [Sequences where Adjacent Divide](count-in-array2138/) | Medium | python |
+| 20 | [Ways to Reach Origin](paths-to-reach-origin3850/) | Medium | python |
 
 ## Factorization
 
@@ -503,21 +504,22 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | 11 | [Generate Usernames](new-registration-system--150419/) | Easy | python |
 | 12 | [k-Anagram](check-if-two-strings-are-k-anagrams-or-not/) | Medium | python |
 | 13 | [Longest Common Prefix of Strings](longest-common-prefix-in-an-array5129/) | Easy | python |
-| 14 | [Longest Matching in Dictionary with Removals](find-largest-word-in-dictionary2430/) | Medium | python |
-| 15 | [Longest Word](display-longest-name0853/) | Basic | python |
-| 16 | [Min Flips for Alternate](min-number-of-flips3210/) | Easy | python |
-| 17 | [Minimum Days](minimum-days--170646/) | Medium | python |
-| 18 | [Nearest Multiple of 10](nearest-multiple-of-102437/) | Easy | python |
-| 19 | [Palindrome with Replacement](palindrome-with-minimum-sum--170648/) | Medium | python |
-| 20 | [Range Vowel Count Queries](range-vowel-count-queries-static/) | Medium | python |
-| 21 | [Remove Consonants](c-program-to-remove-consonants-from-a-string1945/) | Basic | python |
-| 22 | [Remove Vowels](remove-vowels-from-string1446/) | Basic | python |
-| 23 | [Repeated Pattern Check](the-pattern-matcher/) | Easy | python |
-| 24 | [Roll Characters of String](roll-the-characters-of-a-string2127/) | Medium | python |
-| 25 | [String Duplicates Removal](remove-all-duplicates-from-a-given-string4321/) | Easy | python |
-| 26 | [Sum of All Digit Subsequences](sum-of-all-sub-sequences-of-a-number3437/) | Easy | python |
-| 27 | [Sum Two Large Numbers](sum-of-numbers-or-number1219/) | Medium | python |
-| 28 | [Validate an IP Address](validate-an-ip-address-1587115621/) | Medium | python |
+| 14 | [Longest Common Substring](longest-common-substring1452/) | Medium | python |
+| 15 | [Longest Matching in Dictionary with Removals](find-largest-word-in-dictionary2430/) | Medium | python |
+| 16 | [Longest Word](display-longest-name0853/) | Basic | python |
+| 17 | [Min Flips for Alternate](min-number-of-flips3210/) | Easy | python |
+| 18 | [Minimum Days](minimum-days--170646/) | Medium | python |
+| 19 | [Nearest Multiple of 10](nearest-multiple-of-102437/) | Easy | python |
+| 20 | [Palindrome with Replacement](palindrome-with-minimum-sum--170648/) | Medium | python |
+| 21 | [Range Vowel Count Queries](range-vowel-count-queries-static/) | Medium | python |
+| 22 | [Remove Consonants](c-program-to-remove-consonants-from-a-string1945/) | Basic | python |
+| 23 | [Remove Vowels](remove-vowels-from-string1446/) | Basic | python |
+| 24 | [Repeated Pattern Check](the-pattern-matcher/) | Easy | python |
+| 25 | [Roll Characters of String](roll-the-characters-of-a-string2127/) | Medium | python |
+| 26 | [String Duplicates Removal](remove-all-duplicates-from-a-given-string4321/) | Easy | python |
+| 27 | [Sum of All Digit Subsequences](sum-of-all-sub-sequences-of-a-number3437/) | Easy | python |
+| 28 | [Sum Two Large Numbers](sum-of-numbers-or-number1219/) | Medium | python |
+| 29 | [Validate an IP Address](validate-an-ip-address-1587115621/) | Medium | python |
 
 ## subset
 
