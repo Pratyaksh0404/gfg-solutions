@@ -1996,5 +1996,17 @@
     "topics": [
       "Uncategorized"
     ]
+  },
+  {
+    "slug": "longest-common-substring1452",
+    "title": "Longest Common Substring",
+    "difficulty": "Medium",
+    "language": "python",
+    "path": "longest-common-substring1452/",
+    "url": "https://www.geeksforgeeks.org/problems/longest-common-substring1452/1",
+    "topics": [
+      "Strings",
+      "Dynamic Programming"
+    ]
   }
 ]
