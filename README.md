@@ -1,6 +1,6 @@
 # Solutions
 
-**Total solved:** 170 &nbsp;|&nbsp; 🟢 Easy: 43 &nbsp;|&nbsp; 🟡 Medium: 91 &nbsp;|&nbsp; 🔴 Hard: 17
+**Total solved:** 171 &nbsp;|&nbsp; 🟢 Easy: 44 &nbsp;|&nbsp; 🟡 Medium: 91 &nbsp;|&nbsp; 🔴 Hard: 17
 
 _Auto-generated. Do not edit by hand — it will be overwritten on the next sync._
 
@@ -40,17 +40,18 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | 24 | [Minimum Sum Subarray](smallest-sum-contiguous-subarray/) | Medium | python |
 | 25 | [Move all negative elements to end](move-all-negative-elements-to-end1813/) | Easy | python |
 | 26 | [Nearest Multiple of 10](nearest-multiple-of-102437/) | Easy | python |
-| 27 | [Pairs with Less Than K Diff](pairs-with-difference-less-than-k1348/) | Easy | python |
-| 28 | [Roll Characters of String](roll-the-characters-of-a-string2127/) | Medium | python |
-| 29 | [Smallest Subarray Sum Greater Than x](smallest-subarray-with-sum-greater-than-x5651/) | Easy | python |
-| 30 | [Sort in Specific Order](sort-in-specific-order2422/) | Medium | python |
-| 31 | [String Duplicates Removal](remove-all-duplicates-from-a-given-string4321/) | Easy | python |
-| 32 | [Successful Binary Searches Irrespective of Pivot](count-always-found/) | Medium | python |
-| 33 | [Swap Pairs Make Sum Equal](swapping-pairs-make-sum-equal4142/) | Medium | python |
-| 34 | [Transform Array In-Place](rearrange-an-array-with-o1-extra-space3142/) | Medium | python |
-| 35 | [Values with Equal Array Remainders](k-modulus-array-element0255/) | Easy | python |
-| 36 | [Wave Array](wave-array-1587115621/) | Medium | python |
-| 37 | [Ways to Reach Origin](paths-to-reach-origin3850/) | Medium | python |
+| 27 | [Original Array from Prefix Sums](original-array-from-prefix-sums/) | Easy | python |
+| 28 | [Pairs with Less Than K Diff](pairs-with-difference-less-than-k1348/) | Easy | python |
+| 29 | [Roll Characters of String](roll-the-characters-of-a-string2127/) | Medium | python |
+| 30 | [Smallest Subarray Sum Greater Than x](smallest-subarray-with-sum-greater-than-x5651/) | Easy | python |
+| 31 | [Sort in Specific Order](sort-in-specific-order2422/) | Medium | python |
+| 32 | [String Duplicates Removal](remove-all-duplicates-from-a-given-string4321/) | Easy | python |
+| 33 | [Successful Binary Searches Irrespective of Pivot](count-always-found/) | Medium | python |
+| 34 | [Swap Pairs Make Sum Equal](swapping-pairs-make-sum-equal4142/) | Medium | python |
+| 35 | [Transform Array In-Place](rearrange-an-array-with-o1-extra-space3142/) | Medium | python |
+| 36 | [Values with Equal Array Remainders](k-modulus-array-element0255/) | Easy | python |
+| 37 | [Wave Array](wave-array-1587115621/) | Medium | python |
+| 38 | [Ways to Reach Origin](paths-to-reach-origin3850/) | Medium | python |
 
 ## Backtracking
 
@@ -406,7 +407,8 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | 1 | [Geek's Destination with Special Jump](geek-and-her-destination--145724/) | Hard | python |
 | 2 | [Max After m Range Increments](max-value-after-m-range-operation4300/) | Medium | python |
 | 3 | [Minimize Max Min Diff with Subarray Removal](minimize-the-difference/) | Medium | python |
-| 4 | [Range Vowel Count Queries](range-vowel-count-queries-static/) | Medium | python |
+| 4 | [Original Array from Prefix Sums](original-array-from-prefix-sums/) | Easy | python |
+| 5 | [Range Vowel Count Queries](range-vowel-count-queries-static/) | Medium | python |
 
 ## python
 
