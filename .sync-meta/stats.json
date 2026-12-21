@@ -2008,5 +2008,17 @@
       "Strings",
       "Dynamic Programming"
     ]
+  },
+  {
+    "slug": "original-array-from-prefix-sums",
+    "title": "Original Array from Prefix Sums",
+    "difficulty": "Easy",
+    "language": "python",
+    "path": "original-array-from-prefix-sums/",
+    "url": "https://www.geeksforgeeks.org/problems/original-array-from-prefix-sums/1",
+    "topics": [
+      "Prefix Sum",
+      "Arrays"
+    ]
   }
 ]
