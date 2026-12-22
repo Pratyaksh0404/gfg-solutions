@@ -2020,5 +2020,17 @@
       "Prefix Sum",
       "Arrays"
     ]
+  },
+  {
+    "slug": "total-point-counts-from-intervals",
+    "title": "Total Point Counts from Intervals",
+    "difficulty": "Easy",
+    "language": "python",
+    "path": "total-point-counts-from-intervals/",
+    "url": "https://www.geeksforgeeks.org/problems/total-point-counts-from-intervals/1",
+    "topics": [
+      "Prefix Sum",
+      "Arrays"
+    ]
   }
 ]
