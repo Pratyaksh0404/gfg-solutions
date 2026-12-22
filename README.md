@@ -1,6 +1,6 @@
 # Solutions
 
-**Total solved:** 171 &nbsp;|&nbsp; 🟢 Easy: 44 &nbsp;|&nbsp; 🟡 Medium: 91 &nbsp;|&nbsp; 🔴 Hard: 17
+**Total solved:** 172 &nbsp;|&nbsp; 🟢 Easy: 45 &nbsp;|&nbsp; 🟡 Medium: 91 &nbsp;|&nbsp; 🔴 Hard: 17
 
 _Auto-generated. Do not edit by hand — it will be overwritten on the next sync._
 
@@ -48,10 +48,11 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | 32 | [String Duplicates Removal](remove-all-duplicates-from-a-given-string4321/) | Easy | python |
 | 33 | [Successful Binary Searches Irrespective of Pivot](count-always-found/) | Medium | python |
 | 34 | [Swap Pairs Make Sum Equal](swapping-pairs-make-sum-equal4142/) | Medium | python |
-| 35 | [Transform Array In-Place](rearrange-an-array-with-o1-extra-space3142/) | Medium | python |
-| 36 | [Values with Equal Array Remainders](k-modulus-array-element0255/) | Easy | python |
-| 37 | [Wave Array](wave-array-1587115621/) | Medium | python |
-| 38 | [Ways to Reach Origin](paths-to-reach-origin3850/) | Medium | python |
+| 35 | [Total Point Counts from Intervals](total-point-counts-from-intervals/) | Easy | python |
+| 36 | [Transform Array In-Place](rearrange-an-array-with-o1-extra-space3142/) | Medium | python |
+| 37 | [Values with Equal Array Remainders](k-modulus-array-element0255/) | Easy | python |
+| 38 | [Wave Array](wave-array-1587115621/) | Medium | python |
+| 39 | [Ways to Reach Origin](paths-to-reach-origin3850/) | Medium | python |
 
 ## Backtracking
 
@@ -409,6 +410,7 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | 3 | [Minimize Max Min Diff with Subarray Removal](minimize-the-difference/) | Medium | python |
 | 4 | [Original Array from Prefix Sums](original-array-from-prefix-sums/) | Easy | python |
 | 5 | [Range Vowel Count Queries](range-vowel-count-queries-static/) | Medium | python |
+| 6 | [Total Point Counts from Intervals](total-point-counts-from-intervals/) | Easy | python |
 
 ## python
 
