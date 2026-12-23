@@ -2032,5 +2032,19 @@
       "Prefix Sum",
       "Arrays"
     ]
+  },
+  {
+    "slug": "lexicographically-largest-permutation",
+    "title": "Largest Permutation with Corner Insertions",
+    "difficulty": "Easy",
+    "language": "python",
+    "path": "lexicographically-largest-permutation/",
+    "url": "https://www.geeksforgeeks.org/problems/lexicographically-largest-permutation/1",
+    "topics": [
+      "Greedy",
+      "Deque",
+      "Arrays",
+      "Algorithms"
+    ]
   }
 ]
