@@ -2046,5 +2046,18 @@
       "Arrays",
       "Algorithms"
     ]
+  },
+  {
+    "slug": "longest-equal-subarray-with-at-most-k-increments",
+    "title": "Longest Equal Subarray with K Increments",
+    "difficulty": "Medium",
+    "language": "python",
+    "path": "longest-equal-subarray-with-at-most-k-increments/",
+    "url": "https://www.geeksforgeeks.org/problems/longest-equal-subarray-with-at-most-k-increments/1",
+    "topics": [
+      "sliding-window",
+      "Deque",
+      "Arrays"
+    ]
   }
 ]
