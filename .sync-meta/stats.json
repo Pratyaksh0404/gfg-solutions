@@ -2059,5 +2059,20 @@
       "Deque",
       "Arrays"
     ]
+  },
+  {
+    "slug": "nth-term-in-product-of-previous-k-terms-series",
+    "title": "Nth Term of Product Sequence",
+    "difficulty": "Medium",
+    "language": "python",
+    "path": "nth-term-in-product-of-previous-k-terms-series/",
+    "url": "https://www.geeksforgeeks.org/problems/nth-term-in-product-of-previous-k-terms-series/1",
+    "topics": [
+      "Dynamic Programming",
+      "Deque",
+      "Modular Arithmetic",
+      "sliding-window",
+      "Arrays"
+    ]
   }
 ]
