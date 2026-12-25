@@ -1,6 +1,6 @@
 # Solutions
 
-**Total solved:** 174 &nbsp;|&nbsp; 🟢 Easy: 46 &nbsp;|&nbsp; 🟡 Medium: 92 &nbsp;|&nbsp; 🔴 Hard: 17
+**Total solved:** 175 &nbsp;|&nbsp; 🟢 Easy: 46 &nbsp;|&nbsp; 🟡 Medium: 93 &nbsp;|&nbsp; 🔴 Hard: 17
 
 _Auto-generated. Do not edit by hand — it will be overwritten on the next sync._
 
@@ -48,19 +48,20 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | 26 | [Minimum Sum Subarray](smallest-sum-contiguous-subarray/) | Medium | python |
 | 27 | [Move all negative elements to end](move-all-negative-elements-to-end1813/) | Easy | python |
 | 28 | [Nearest Multiple of 10](nearest-multiple-of-102437/) | Easy | python |
-| 29 | [Original Array from Prefix Sums](original-array-from-prefix-sums/) | Easy | python |
-| 30 | [Pairs with Less Than K Diff](pairs-with-difference-less-than-k1348/) | Easy | python |
-| 31 | [Roll Characters of String](roll-the-characters-of-a-string2127/) | Medium | python |
-| 32 | [Smallest Subarray Sum Greater Than x](smallest-subarray-with-sum-greater-than-x5651/) | Easy | python |
-| 33 | [Sort in Specific Order](sort-in-specific-order2422/) | Medium | python |
-| 34 | [String Duplicates Removal](remove-all-duplicates-from-a-given-string4321/) | Easy | python |
-| 35 | [Successful Binary Searches Irrespective of Pivot](count-always-found/) | Medium | python |
-| 36 | [Swap Pairs Make Sum Equal](swapping-pairs-make-sum-equal4142/) | Medium | python |
-| 37 | [Total Point Counts from Intervals](total-point-counts-from-intervals/) | Easy | python |
-| 38 | [Transform Array In-Place](rearrange-an-array-with-o1-extra-space3142/) | Medium | python |
-| 39 | [Values with Equal Array Remainders](k-modulus-array-element0255/) | Easy | python |
-| 40 | [Wave Array](wave-array-1587115621/) | Medium | python |
-| 41 | [Ways to Reach Origin](paths-to-reach-origin3850/) | Medium | python |
+| 29 | [Nth Term of Product Sequence](nth-term-in-product-of-previous-k-terms-series/) | Medium | python |
+| 30 | [Original Array from Prefix Sums](original-array-from-prefix-sums/) | Easy | python |
+| 31 | [Pairs with Less Than K Diff](pairs-with-difference-less-than-k1348/) | Easy | python |
+| 32 | [Roll Characters of String](roll-the-characters-of-a-string2127/) | Medium | python |
+| 33 | [Smallest Subarray Sum Greater Than x](smallest-subarray-with-sum-greater-than-x5651/) | Easy | python |
+| 34 | [Sort in Specific Order](sort-in-specific-order2422/) | Medium | python |
+| 35 | [String Duplicates Removal](remove-all-duplicates-from-a-given-string4321/) | Easy | python |
+| 36 | [Successful Binary Searches Irrespective of Pivot](count-always-found/) | Medium | python |
+| 37 | [Swap Pairs Make Sum Equal](swapping-pairs-make-sum-equal4142/) | Medium | python |
+| 38 | [Total Point Counts from Intervals](total-point-counts-from-intervals/) | Easy | python |
+| 39 | [Transform Array In-Place](rearrange-an-array-with-o1-extra-space3142/) | Medium | python |
+| 40 | [Values with Equal Array Remainders](k-modulus-array-element0255/) | Easy | python |
+| 41 | [Wave Array](wave-array-1587115621/) | Medium | python |
+| 42 | [Ways to Reach Origin](paths-to-reach-origin3850/) | Medium | python |
 
 ## Backtracking
 
@@ -146,6 +147,7 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | 1 | [Largest Permutation with Corner Insertions](lexicographically-largest-permutation/) | Easy | python |
 | 2 | [Longest Equal Subarray with K Increments](longest-equal-subarray-with-at-most-k-increments/) | Medium | python |
 | 3 | [Min Edge Reversals for Path](minimum-edges/) | Medium | python |
+| 4 | [Nth Term of Product Sequence](nth-term-in-product-of-previous-k-terms-series/) | Medium | python |
 
 ## Design-Pattern
 
@@ -206,9 +208,10 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | 15 | [Minimum Moves to Sort Permutation](morning-assembly3038/) | Medium | python |
 | 16 | [Minimum Operations to Reach n](find-optimum-operation4504/) | Easy | python |
 | 17 | [Minimum Sum Subarray](smallest-sum-contiguous-subarray/) | Medium | python |
-| 18 | [Pyramid Array with Reduce Operations](pyramid-form3044/) | Medium | python |
-| 19 | [Sequences where Adjacent Divide](count-in-array2138/) | Medium | python |
-| 20 | [Ways to Reach Origin](paths-to-reach-origin3850/) | Medium | python |
+| 18 | [Nth Term of Product Sequence](nth-term-in-product-of-previous-k-terms-series/) | Medium | python |
+| 19 | [Pyramid Array with Reduce Operations](pyramid-form3044/) | Medium | python |
+| 20 | [Sequences where Adjacent Divide](count-in-array2138/) | Medium | python |
+| 21 | [Ways to Reach Origin](paths-to-reach-origin3850/) | Medium | python |
 
 ## Factorization
 
@@ -376,8 +379,9 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 |---|---|---|---|
 | 1 | [Friends Pairing Problem](friends-pairing-problem5425/) | Medium | python |
 | 2 | [Geek's Destination with Special Jump](geek-and-her-destination--145724/) | Hard | python |
-| 3 | [Sequences where Adjacent Divide](count-in-array2138/) | Medium | python |
-| 4 | [Subsets with MEX in Range](crazy-subsets--131708/) | Hard | python |
+| 3 | [Nth Term of Product Sequence](nth-term-in-product-of-previous-k-terms-series/) | Medium | python |
+| 4 | [Sequences where Adjacent Divide](count-in-array2138/) | Medium | python |
+| 5 | [Subsets with MEX in Range](crazy-subsets--131708/) | Hard | python |
 
 ## Number Theory
 
@@ -479,7 +483,8 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | 1 | [Longest Equal Subarray with K Increments](longest-equal-subarray-with-at-most-k-increments/) | Medium | python |
 | 2 | [Maximum Frequency with K Increments](maximum-frequency-1662528911/) | Medium | python |
 | 3 | [Maximum Packages within Time](bird-and-maximum-fruit-gathering0509/) | Easy | python |
-| 4 | [Smallest Subarray Sum Greater Than x](smallest-subarray-with-sum-greater-than-x5651/) | Easy | python |
+| 4 | [Nth Term of Product Sequence](nth-term-in-product-of-previous-k-terms-series/) | Medium | python |
+| 5 | [Smallest Subarray Sum Greater Than x](smallest-subarray-with-sum-greater-than-x5651/) | Easy | python |
 
 ## Sorting
 
