@@ -2074,5 +2074,19 @@
       "sliding-window",
       "Arrays"
     ]
+  },
+  {
+    "slug": "minimum-deques-to-sort-an-array",
+    "title": "Minimum Deques to Sort Array",
+    "difficulty": "Medium",
+    "language": "python",
+    "path": "minimum-deques-to-sort-an-array/",
+    "url": "https://www.geeksforgeeks.org/problems/minimum-deques-to-sort-an-array/1",
+    "topics": [
+      "Sorting",
+      "Greedy",
+      "Deque",
+      "Arrays"
+    ]
   }
 ]
