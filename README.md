@@ -1,6 +1,6 @@
 # Solutions
 
-**Total solved:** 175 &nbsp;|&nbsp; 🟢 Easy: 46 &nbsp;|&nbsp; 🟡 Medium: 93 &nbsp;|&nbsp; 🔴 Hard: 17
+**Total solved:** 176 &nbsp;|&nbsp; 🟢 Easy: 46 &nbsp;|&nbsp; 🟡 Medium: 94 &nbsp;|&nbsp; 🔴 Hard: 17
 
 _Auto-generated. Do not edit by hand — it will be overwritten on the next sync._
 
@@ -41,27 +41,28 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | 19 | [Maximum Packages within Time](bird-and-maximum-fruit-gathering0509/) | Easy | python |
 | 20 | [Maximum Subarray Sum with One Square Allowed](maximum-sum-subarray--143510/) | Medium | python |
 | 21 | [Minimize Max Min Diff with Subarray Removal](minimize-the-difference/) | Medium | python |
-| 22 | [Minimum Elements Outside Subsequences](minimum-number-of-elements-which-are-not-part-of-increasing-or-decreasing-subsequence2617/) | Hard | python |
-| 23 | [Minimum Increment or Double Operations to Convert](minimum-steps-to-get-desired-array5519/) | Medium | python |
-| 24 | [Minimum Moves to Sort Permutation](morning-assembly3038/) | Medium | python |
-| 25 | [Minimum Platforms](minimum-platforms-1587115620/) | Medium | python |
-| 26 | [Minimum Sum Subarray](smallest-sum-contiguous-subarray/) | Medium | python |
-| 27 | [Move all negative elements to end](move-all-negative-elements-to-end1813/) | Easy | python |
-| 28 | [Nearest Multiple of 10](nearest-multiple-of-102437/) | Easy | python |
-| 29 | [Nth Term of Product Sequence](nth-term-in-product-of-previous-k-terms-series/) | Medium | python |
-| 30 | [Original Array from Prefix Sums](original-array-from-prefix-sums/) | Easy | python |
-| 31 | [Pairs with Less Than K Diff](pairs-with-difference-less-than-k1348/) | Easy | python |
-| 32 | [Roll Characters of String](roll-the-characters-of-a-string2127/) | Medium | python |
-| 33 | [Smallest Subarray Sum Greater Than x](smallest-subarray-with-sum-greater-than-x5651/) | Easy | python |
-| 34 | [Sort in Specific Order](sort-in-specific-order2422/) | Medium | python |
-| 35 | [String Duplicates Removal](remove-all-duplicates-from-a-given-string4321/) | Easy | python |
-| 36 | [Successful Binary Searches Irrespective of Pivot](count-always-found/) | Medium | python |
-| 37 | [Swap Pairs Make Sum Equal](swapping-pairs-make-sum-equal4142/) | Medium | python |
-| 38 | [Total Point Counts from Intervals](total-point-counts-from-intervals/) | Easy | python |
-| 39 | [Transform Array In-Place](rearrange-an-array-with-o1-extra-space3142/) | Medium | python |
-| 40 | [Values with Equal Array Remainders](k-modulus-array-element0255/) | Easy | python |
-| 41 | [Wave Array](wave-array-1587115621/) | Medium | python |
-| 42 | [Ways to Reach Origin](paths-to-reach-origin3850/) | Medium | python |
+| 22 | [Minimum Deques to Sort Array](minimum-deques-to-sort-an-array/) | Medium | python |
+| 23 | [Minimum Elements Outside Subsequences](minimum-number-of-elements-which-are-not-part-of-increasing-or-decreasing-subsequence2617/) | Hard | python |
+| 24 | [Minimum Increment or Double Operations to Convert](minimum-steps-to-get-desired-array5519/) | Medium | python |
+| 25 | [Minimum Moves to Sort Permutation](morning-assembly3038/) | Medium | python |
+| 26 | [Minimum Platforms](minimum-platforms-1587115620/) | Medium | python |
+| 27 | [Minimum Sum Subarray](smallest-sum-contiguous-subarray/) | Medium | python |
+| 28 | [Move all negative elements to end](move-all-negative-elements-to-end1813/) | Easy | python |
+| 29 | [Nearest Multiple of 10](nearest-multiple-of-102437/) | Easy | python |
+| 30 | [Nth Term of Product Sequence](nth-term-in-product-of-previous-k-terms-series/) | Medium | python |
+| 31 | [Original Array from Prefix Sums](original-array-from-prefix-sums/) | Easy | python |
+| 32 | [Pairs with Less Than K Diff](pairs-with-difference-less-than-k1348/) | Easy | python |
+| 33 | [Roll Characters of String](roll-the-characters-of-a-string2127/) | Medium | python |
+| 34 | [Smallest Subarray Sum Greater Than x](smallest-subarray-with-sum-greater-than-x5651/) | Easy | python |
+| 35 | [Sort in Specific Order](sort-in-specific-order2422/) | Medium | python |
+| 36 | [String Duplicates Removal](remove-all-duplicates-from-a-given-string4321/) | Easy | python |
+| 37 | [Successful Binary Searches Irrespective of Pivot](count-always-found/) | Medium | python |
+| 38 | [Swap Pairs Make Sum Equal](swapping-pairs-make-sum-equal4142/) | Medium | python |
+| 39 | [Total Point Counts from Intervals](total-point-counts-from-intervals/) | Easy | python |
+| 40 | [Transform Array In-Place](rearrange-an-array-with-o1-extra-space3142/) | Medium | python |
+| 41 | [Values with Equal Array Remainders](k-modulus-array-element0255/) | Easy | python |
+| 42 | [Wave Array](wave-array-1587115621/) | Medium | python |
+| 43 | [Ways to Reach Origin](paths-to-reach-origin3850/) | Medium | python |
 
 ## Backtracking
 
@@ -147,7 +148,8 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | 1 | [Largest Permutation with Corner Insertions](lexicographically-largest-permutation/) | Easy | python |
 | 2 | [Longest Equal Subarray with K Increments](longest-equal-subarray-with-at-most-k-increments/) | Medium | python |
 | 3 | [Min Edge Reversals for Path](minimum-edges/) | Medium | python |
-| 4 | [Nth Term of Product Sequence](nth-term-in-product-of-previous-k-terms-series/) | Medium | python |
+| 4 | [Minimum Deques to Sort Array](minimum-deques-to-sort-an-array/) | Medium | python |
+| 5 | [Nth Term of Product Sequence](nth-term-in-product-of-previous-k-terms-series/) | Medium | python |
 
 ## Design-Pattern
 
@@ -274,10 +276,11 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | 6 | [Largest Permutation with Corner Insertions](lexicographically-largest-permutation/) | Easy | python |
 | 7 | [Majority Element](majority-element-1587115620/) | Medium | python |
 | 8 | [Max Equal Sum in 3 Stacks](find-maximum-equal-sum-of-three-stacks/) | Medium | python |
-| 9 | [Minimum Operations to Reach n](find-optimum-operation4504/) | Easy | python |
-| 10 | [Minimum Platforms](minimum-platforms-1587115620/) | Medium | python |
-| 11 | [Minimum Spanning Tree](minimum-spanning-tree/) | Medium | python |
-| 12 | [Shop in Candy Store](shop-in-candy-store1145/) | Easy | python |
+| 9 | [Minimum Deques to Sort Array](minimum-deques-to-sort-an-array/) | Medium | python |
+| 10 | [Minimum Operations to Reach n](find-optimum-operation4504/) | Easy | python |
+| 11 | [Minimum Platforms](minimum-platforms-1587115620/) | Medium | python |
+| 12 | [Minimum Spanning Tree](minimum-spanning-tree/) | Medium | python |
+| 13 | [Shop in Candy Store](shop-in-candy-store1145/) | Easy | python |
 
 ## Hash
 
@@ -494,13 +497,14 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | 2 | [K-th Missing in Natural Numbers](k-th-missing-element-in-natural-numbers/) | Medium | python |
 | 3 | [Largest with Same Parity Adjacent Swaps](even-swap/) | Medium | python |
 | 4 | [Maximum Height Disc Stack](stacking-up-discs1315/) | Hard | python |
-| 5 | [Minimum Platforms](minimum-platforms-1587115620/) | Medium | python |
-| 6 | [Minimum Time to Finish Project](project-manager--141631/) | Medium | python |
-| 7 | [Shop in Candy Store](shop-in-candy-store1145/) | Easy | python |
-| 8 | [Sort in Specific Order](sort-in-specific-order2422/) | Medium | python |
-| 9 | [Sort Two Parts Sorted](sort-the-half-sorted2157/) | Easy | python |
-| 10 | [Two Pairs with Same Sum](satisfy-the-equation5847/) | Medium | python |
-| 11 | [Wave Array](wave-array-1587115621/) | Medium | python |
+| 5 | [Minimum Deques to Sort Array](minimum-deques-to-sort-an-array/) | Medium | python |
+| 6 | [Minimum Platforms](minimum-platforms-1587115620/) | Medium | python |
+| 7 | [Minimum Time to Finish Project](project-manager--141631/) | Medium | python |
+| 8 | [Shop in Candy Store](shop-in-candy-store1145/) | Easy | python |
+| 9 | [Sort in Specific Order](sort-in-specific-order2422/) | Medium | python |
+| 10 | [Sort Two Parts Sorted](sort-the-half-sorted2157/) | Easy | python |
+| 11 | [Two Pairs with Same Sum](satisfy-the-equation5847/) | Medium | python |
+| 12 | [Wave Array](wave-array-1587115621/) | Medium | python |
 
 ## Stack
 
