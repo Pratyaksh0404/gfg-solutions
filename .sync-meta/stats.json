@@ -2088,5 +2088,19 @@
       "Deque",
       "Arrays"
     ]
+  },
+  {
+    "slug": "lexicographically-largest-bitonic-sequence--104046",
+    "title": "Lexicographically Largest Bitonic Sequence",
+    "difficulty": "Easy",
+    "language": "python",
+    "path": "lexicographically-largest-bitonic-sequence--104046/",
+    "url": "https://www.geeksforgeeks.org/problems/lexicographically-largest-bitonic-sequence--104046/1",
+    "topics": [
+      "Greedy",
+      "Mathematics",
+      "Arrays",
+      "Algorithms"
+    ]
   }
 ]
