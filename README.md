@@ -1,6 +1,6 @@
 # Solutions
 
-**Total solved:** 176 &nbsp;|&nbsp; 🟢 Easy: 46 &nbsp;|&nbsp; 🟡 Medium: 94 &nbsp;|&nbsp; 🔴 Hard: 17
+**Total solved:** 177 &nbsp;|&nbsp; 🟢 Easy: 47 &nbsp;|&nbsp; 🟡 Medium: 94 &nbsp;|&nbsp; 🔴 Hard: 17
 
 _Auto-generated. Do not edit by hand — it will be overwritten on the next sync._
 
@@ -15,6 +15,7 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | # | My Solution | Difficulty | Language |
 |---|---|---|---|
 | 1 | [Largest Permutation with Corner Insertions](lexicographically-largest-permutation/) | Easy | python |
+| 2 | [Lexicographically Largest Bitonic Sequence](lexicographically-largest-bitonic-sequence--104046/) | Easy | python |
 
 ## Arrays
 
@@ -29,40 +30,41 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | 7 | [Largest Permutation with Corner Insertions](lexicographically-largest-permutation/) | Easy | python |
 | 8 | [Largest Rectangle with Column Swaps](find-the-largest-rectangle-of-1s-with-swapping-of-columns-allowed0243/) | Hard | python |
 | 9 | [Largest with Same Parity Adjacent Swaps](even-swap/) | Medium | python |
-| 10 | [Longest Common Prefix of Strings](longest-common-prefix-in-an-array5129/) | Easy | python |
-| 11 | [Longest Equal Subarray with K Increments](longest-equal-subarray-with-at-most-k-increments/) | Medium | python |
-| 12 | [Longest Word](display-longest-name0853/) | Basic | python |
-| 13 | [Majority Element](majority-element-1587115620/) | Medium | python |
-| 14 | [Majority Element - More Than n/3](majority-vote/) | Medium | python |
-| 15 | [Marks from Ranks](find-marks-from-ranks/) | Medium | python |
-| 16 | [Max Adjacent Diffs Sum with 1 Replacements](modify-array-to-maximize-sum-of-adjacent-differences1729/) | Medium | python |
-| 17 | [Max After m Range Increments](max-value-after-m-range-operation4300/) | Medium | python |
-| 18 | [Max Product Subsequence of Size K](maximum-product4633/) | Medium | python |
-| 19 | [Maximum Packages within Time](bird-and-maximum-fruit-gathering0509/) | Easy | python |
-| 20 | [Maximum Subarray Sum with One Square Allowed](maximum-sum-subarray--143510/) | Medium | python |
-| 21 | [Minimize Max Min Diff with Subarray Removal](minimize-the-difference/) | Medium | python |
-| 22 | [Minimum Deques to Sort Array](minimum-deques-to-sort-an-array/) | Medium | python |
-| 23 | [Minimum Elements Outside Subsequences](minimum-number-of-elements-which-are-not-part-of-increasing-or-decreasing-subsequence2617/) | Hard | python |
-| 24 | [Minimum Increment or Double Operations to Convert](minimum-steps-to-get-desired-array5519/) | Medium | python |
-| 25 | [Minimum Moves to Sort Permutation](morning-assembly3038/) | Medium | python |
-| 26 | [Minimum Platforms](minimum-platforms-1587115620/) | Medium | python |
-| 27 | [Minimum Sum Subarray](smallest-sum-contiguous-subarray/) | Medium | python |
-| 28 | [Move all negative elements to end](move-all-negative-elements-to-end1813/) | Easy | python |
-| 29 | [Nearest Multiple of 10](nearest-multiple-of-102437/) | Easy | python |
-| 30 | [Nth Term of Product Sequence](nth-term-in-product-of-previous-k-terms-series/) | Medium | python |
-| 31 | [Original Array from Prefix Sums](original-array-from-prefix-sums/) | Easy | python |
-| 32 | [Pairs with Less Than K Diff](pairs-with-difference-less-than-k1348/) | Easy | python |
-| 33 | [Roll Characters of String](roll-the-characters-of-a-string2127/) | Medium | python |
-| 34 | [Smallest Subarray Sum Greater Than x](smallest-subarray-with-sum-greater-than-x5651/) | Easy | python |
-| 35 | [Sort in Specific Order](sort-in-specific-order2422/) | Medium | python |
-| 36 | [String Duplicates Removal](remove-all-duplicates-from-a-given-string4321/) | Easy | python |
-| 37 | [Successful Binary Searches Irrespective of Pivot](count-always-found/) | Medium | python |
-| 38 | [Swap Pairs Make Sum Equal](swapping-pairs-make-sum-equal4142/) | Medium | python |
-| 39 | [Total Point Counts from Intervals](total-point-counts-from-intervals/) | Easy | python |
-| 40 | [Transform Array In-Place](rearrange-an-array-with-o1-extra-space3142/) | Medium | python |
-| 41 | [Values with Equal Array Remainders](k-modulus-array-element0255/) | Easy | python |
-| 42 | [Wave Array](wave-array-1587115621/) | Medium | python |
-| 43 | [Ways to Reach Origin](paths-to-reach-origin3850/) | Medium | python |
+| 10 | [Lexicographically Largest Bitonic Sequence](lexicographically-largest-bitonic-sequence--104046/) | Easy | python |
+| 11 | [Longest Common Prefix of Strings](longest-common-prefix-in-an-array5129/) | Easy | python |
+| 12 | [Longest Equal Subarray with K Increments](longest-equal-subarray-with-at-most-k-increments/) | Medium | python |
+| 13 | [Longest Word](display-longest-name0853/) | Basic | python |
+| 14 | [Majority Element](majority-element-1587115620/) | Medium | python |
+| 15 | [Majority Element - More Than n/3](majority-vote/) | Medium | python |
+| 16 | [Marks from Ranks](find-marks-from-ranks/) | Medium | python |
+| 17 | [Max Adjacent Diffs Sum with 1 Replacements](modify-array-to-maximize-sum-of-adjacent-differences1729/) | Medium | python |
+| 18 | [Max After m Range Increments](max-value-after-m-range-operation4300/) | Medium | python |
+| 19 | [Max Product Subsequence of Size K](maximum-product4633/) | Medium | python |
+| 20 | [Maximum Packages within Time](bird-and-maximum-fruit-gathering0509/) | Easy | python |
+| 21 | [Maximum Subarray Sum with One Square Allowed](maximum-sum-subarray--143510/) | Medium | python |
+| 22 | [Minimize Max Min Diff with Subarray Removal](minimize-the-difference/) | Medium | python |
+| 23 | [Minimum Deques to Sort Array](minimum-deques-to-sort-an-array/) | Medium | python |
+| 24 | [Minimum Elements Outside Subsequences](minimum-number-of-elements-which-are-not-part-of-increasing-or-decreasing-subsequence2617/) | Hard | python |
+| 25 | [Minimum Increment or Double Operations to Convert](minimum-steps-to-get-desired-array5519/) | Medium | python |
+| 26 | [Minimum Moves to Sort Permutation](morning-assembly3038/) | Medium | python |
+| 27 | [Minimum Platforms](minimum-platforms-1587115620/) | Medium | python |
+| 28 | [Minimum Sum Subarray](smallest-sum-contiguous-subarray/) | Medium | python |
+| 29 | [Move all negative elements to end](move-all-negative-elements-to-end1813/) | Easy | python |
+| 30 | [Nearest Multiple of 10](nearest-multiple-of-102437/) | Easy | python |
+| 31 | [Nth Term of Product Sequence](nth-term-in-product-of-previous-k-terms-series/) | Medium | python |
+| 32 | [Original Array from Prefix Sums](original-array-from-prefix-sums/) | Easy | python |
+| 33 | [Pairs with Less Than K Diff](pairs-with-difference-less-than-k1348/) | Easy | python |
+| 34 | [Roll Characters of String](roll-the-characters-of-a-string2127/) | Medium | python |
+| 35 | [Smallest Subarray Sum Greater Than x](smallest-subarray-with-sum-greater-than-x5651/) | Easy | python |
+| 36 | [Sort in Specific Order](sort-in-specific-order2422/) | Medium | python |
+| 37 | [String Duplicates Removal](remove-all-duplicates-from-a-given-string4321/) | Easy | python |
+| 38 | [Successful Binary Searches Irrespective of Pivot](count-always-found/) | Medium | python |
+| 39 | [Swap Pairs Make Sum Equal](swapping-pairs-make-sum-equal4142/) | Medium | python |
+| 40 | [Total Point Counts from Intervals](total-point-counts-from-intervals/) | Easy | python |
+| 41 | [Transform Array In-Place](rearrange-an-array-with-o1-extra-space3142/) | Medium | python |
+| 42 | [Values with Equal Array Remainders](k-modulus-array-element0255/) | Easy | python |
+| 43 | [Wave Array](wave-array-1587115621/) | Medium | python |
+| 44 | [Ways to Reach Origin](paths-to-reach-origin3850/) | Medium | python |
 
 ## Backtracking
 
@@ -274,13 +276,14 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | 4 | [Gas Station](circular-tour-1587115620/) | Medium | python |
 | 5 | [Geek's Destination with Special Jump](geek-and-her-destination--145724/) | Hard | python |
 | 6 | [Largest Permutation with Corner Insertions](lexicographically-largest-permutation/) | Easy | python |
-| 7 | [Majority Element](majority-element-1587115620/) | Medium | python |
-| 8 | [Max Equal Sum in 3 Stacks](find-maximum-equal-sum-of-three-stacks/) | Medium | python |
-| 9 | [Minimum Deques to Sort Array](minimum-deques-to-sort-an-array/) | Medium | python |
-| 10 | [Minimum Operations to Reach n](find-optimum-operation4504/) | Easy | python |
-| 11 | [Minimum Platforms](minimum-platforms-1587115620/) | Medium | python |
-| 12 | [Minimum Spanning Tree](minimum-spanning-tree/) | Medium | python |
-| 13 | [Shop in Candy Store](shop-in-candy-store1145/) | Easy | python |
+| 7 | [Lexicographically Largest Bitonic Sequence](lexicographically-largest-bitonic-sequence--104046/) | Easy | python |
+| 8 | [Majority Element](majority-element-1587115620/) | Medium | python |
+| 9 | [Max Equal Sum in 3 Stacks](find-maximum-equal-sum-of-three-stacks/) | Medium | python |
+| 10 | [Minimum Deques to Sort Array](minimum-deques-to-sort-an-array/) | Medium | python |
+| 11 | [Minimum Operations to Reach n](find-optimum-operation4504/) | Easy | python |
+| 12 | [Minimum Platforms](minimum-platforms-1587115620/) | Medium | python |
+| 13 | [Minimum Spanning Tree](minimum-spanning-tree/) | Medium | python |
+| 14 | [Shop in Candy Store](shop-in-candy-store1145/) | Easy | python |
 
 ## Hash
 
@@ -344,21 +347,22 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | 10 | [Find nth root of m](find-nth-root-of-m5843/) | Medium | python |
 | 11 | [Geek's Destination with Special Jump](geek-and-her-destination--145724/) | Hard | python |
 | 12 | [LCM And GCD](lcm-and-gcd4516/) | Easy | python |
-| 13 | [Max After m Range Increments](max-value-after-m-range-operation4300/) | Medium | python |
-| 14 | [Max Digit Sum Number in 1 to n](biggest-integer-having-maximum-digit-sum1704/) | Easy | python |
-| 15 | [Minimum Squares with Full Cuts](squares-in-reactangle3340/) | Medium | python |
-| 16 | [Minimum Time with 2 Scanners](find-the-minimum-time0253/) | Easy | python |
-| 17 | [N-th Term of GP](series-gp4646/) | Easy | python |
-| 18 | [Nearest Multiple of 10](nearest-multiple-of-102437/) | Easy | python |
-| 19 | [Nth in Concatenated Decimal String](nth-character-in-concatenated-decimal-string0245/) | Medium | python |
-| 20 | [Numbers with Constraints on Digits and Digit Sum](special-digits--170647/) | Hard | python |
-| 21 | [Pairs with Given GCD and LCM](possible-pairs1550/) | Easy | python |
-| 22 | [Range GCD Queries](range-gcd-queries3654/) | Medium | python |
-| 23 | [Reverse Digits](reverse-digit0316/) | Basic | python |
-| 24 | [Shortest Path From 1 To n](shortest-path-from-1-to-n0156/) | Easy | python |
-| 25 | [Subsets with MEX in Range](crazy-subsets--131708/) | Hard | python |
-| 26 | [Sum of Pairwise ANDs](sum-of-products5049/) | Medium | python |
-| 27 | [Values with Equal Array Remainders](k-modulus-array-element0255/) | Easy | python |
+| 13 | [Lexicographically Largest Bitonic Sequence](lexicographically-largest-bitonic-sequence--104046/) | Easy | python |
+| 14 | [Max After m Range Increments](max-value-after-m-range-operation4300/) | Medium | python |
+| 15 | [Max Digit Sum Number in 1 to n](biggest-integer-having-maximum-digit-sum1704/) | Easy | python |
+| 16 | [Minimum Squares with Full Cuts](squares-in-reactangle3340/) | Medium | python |
+| 17 | [Minimum Time with 2 Scanners](find-the-minimum-time0253/) | Easy | python |
+| 18 | [N-th Term of GP](series-gp4646/) | Easy | python |
+| 19 | [Nearest Multiple of 10](nearest-multiple-of-102437/) | Easy | python |
+| 20 | [Nth in Concatenated Decimal String](nth-character-in-concatenated-decimal-string0245/) | Medium | python |
+| 21 | [Numbers with Constraints on Digits and Digit Sum](special-digits--170647/) | Hard | python |
+| 22 | [Pairs with Given GCD and LCM](possible-pairs1550/) | Easy | python |
+| 23 | [Range GCD Queries](range-gcd-queries3654/) | Medium | python |
+| 24 | [Reverse Digits](reverse-digit0316/) | Basic | python |
+| 25 | [Shortest Path From 1 To n](shortest-path-from-1-to-n0156/) | Easy | python |
+| 26 | [Subsets with MEX in Range](crazy-subsets--131708/) | Hard | python |
+| 27 | [Sum of Pairwise ANDs](sum-of-products5049/) | Medium | python |
+| 28 | [Values with Equal Array Remainders](k-modulus-array-element0255/) | Easy | python |
 
 ## Matrix
 
