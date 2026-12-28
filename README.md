@@ -1,6 +1,6 @@
 # Solutions
 
-**Total solved:** 177 &nbsp;|&nbsp; 🟢 Easy: 47 &nbsp;|&nbsp; 🟡 Medium: 94 &nbsp;|&nbsp; 🔴 Hard: 17
+**Total solved:** 178 &nbsp;|&nbsp; 🟢 Easy: 47 &nbsp;|&nbsp; 🟡 Medium: 95 &nbsp;|&nbsp; 🔴 Hard: 17
 
 _Auto-generated. Do not edit by hand — it will be overwritten on the next sync._
 
@@ -59,12 +59,13 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | 36 | [Sort in Specific Order](sort-in-specific-order2422/) | Medium | python |
 | 37 | [String Duplicates Removal](remove-all-duplicates-from-a-given-string4321/) | Easy | python |
 | 38 | [Successful Binary Searches Irrespective of Pivot](count-always-found/) | Medium | python |
-| 39 | [Swap Pairs Make Sum Equal](swapping-pairs-make-sum-equal4142/) | Medium | python |
-| 40 | [Total Point Counts from Intervals](total-point-counts-from-intervals/) | Easy | python |
-| 41 | [Transform Array In-Place](rearrange-an-array-with-o1-extra-space3142/) | Medium | python |
-| 42 | [Values with Equal Array Remainders](k-modulus-array-element0255/) | Easy | python |
-| 43 | [Wave Array](wave-array-1587115621/) | Medium | python |
-| 44 | [Ways to Reach Origin](paths-to-reach-origin3850/) | Medium | python |
+| 39 | [Sum of Subarray Ranges](sum-of-subarray-ranges--102202/) | Medium | python |
+| 40 | [Swap Pairs Make Sum Equal](swapping-pairs-make-sum-equal4142/) | Medium | python |
+| 41 | [Total Point Counts from Intervals](total-point-counts-from-intervals/) | Easy | python |
+| 42 | [Transform Array In-Place](rearrange-an-array-with-o1-extra-space3142/) | Medium | python |
+| 43 | [Values with Equal Array Remainders](k-modulus-array-element0255/) | Easy | python |
+| 44 | [Wave Array](wave-array-1587115621/) | Medium | python |
+| 45 | [Ways to Reach Origin](paths-to-reach-origin3850/) | Medium | python |
 
 ## Backtracking
 
@@ -515,6 +516,7 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | # | My Solution | Difficulty | Language |
 |---|---|---|---|
 | 1 | [Max Equal Sum in 3 Stacks](find-maximum-equal-sum-of-three-stacks/) | Medium | python |
+| 2 | [Sum of Subarray Ranges](sum-of-subarray-ranges--102202/) | Medium | python |
 
 ## Strings
 
