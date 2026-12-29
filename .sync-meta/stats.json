@@ -2114,5 +2114,16 @@
       "Stack",
       "Arrays"
     ]
+  },
+  {
+    "slug": "minimum-subsets-with-distinct-elements",
+    "title": "Minimum Subsets with Distinct",
+    "difficulty": "Easy",
+    "language": "python",
+    "path": "minimum-subsets-with-distinct-elements/",
+    "url": "https://www.geeksforgeeks.org/problems/minimum-subsets-with-distinct-elements/1",
+    "topics": [
+      "Uncategorized"
+    ]
   }
 ]
