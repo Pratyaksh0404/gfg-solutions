@@ -2125,5 +2125,16 @@
     "topics": [
       "Uncategorized"
     ]
+  },
+  {
+    "slug": "bridge-and-torch-problem",
+    "title": "Bridge and Torch",
+    "difficulty": "Medium",
+    "language": "python",
+    "path": "bridge-and-torch-problem/",
+    "url": "https://www.geeksforgeeks.org/problems/bridge-and-torch-problem/1",
+    "topics": [
+      "Dynamic Programming"
+    ]
   }
 ]
