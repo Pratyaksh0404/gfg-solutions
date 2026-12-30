@@ -1,6 +1,6 @@
 # Solutions
 
-**Total solved:** 179 &nbsp;|&nbsp; 🟢 Easy: 48 &nbsp;|&nbsp; 🟡 Medium: 95 &nbsp;|&nbsp; 🔴 Hard: 17
+**Total solved:** 180 &nbsp;|&nbsp; 🟢 Easy: 48 &nbsp;|&nbsp; 🟡 Medium: 96 &nbsp;|&nbsp; 🔴 Hard: 17
 
 _Auto-generated. Do not edit by hand — it will be overwritten on the next sync._
 
@@ -197,26 +197,27 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | # | My Solution | Difficulty | Language |
 |---|---|---|---|
 | 1 | [Box Stacking](box-stacking/) | Hard | python |
-| 2 | [Count Indices That Escape the Array](good-stones--170647/) | Medium | python |
-| 3 | [Count Palindromic Strings with Constraints](number-of-palindromic-strings2706/) | Medium | python |
-| 4 | [Count Subsequences Divisible by n](number-of-subsequences-in-a-string-divisible-by-n5947/) | Medium | python |
-| 5 | [Longest Common Substring](longest-common-substring1452/) | Medium | python |
-| 6 | [Longest Increasing Path in Matrix](longest-increasing-path-in-a-matrix/) | Hard | python |
-| 7 | [Max Adjacent Diffs Sum with 1 Replacements](modify-array-to-maximize-sum-of-adjacent-differences1729/) | Medium | python |
-| 8 | [Maximum Height Disc Stack](stacking-up-discs1315/) | Hard | python |
-| 9 | [Maximum Weight Transformation of String](maximum-weight-transformation-of-a-given-string3551/) | Medium | python |
-| 10 | [Min Cost To Make Two Strings Identical](minimum-cost-to-make-two-strings-identical1107/) | Medium | python |
-| 11 | [Minimum Cost for n Characters](minimum-time1238/) | Medium | python |
-| 12 | [Minimum Cost Pizza Selection](pizza-mania0155/) | Medium | python |
-| 13 | [Minimum Cost Selection](buying-vegetables0016/) | Medium | python |
-| 14 | [Minimum Elements Outside Subsequences](minimum-number-of-elements-which-are-not-part-of-increasing-or-decreasing-subsequence2617/) | Hard | python |
-| 15 | [Minimum Moves to Sort Permutation](morning-assembly3038/) | Medium | python |
-| 16 | [Minimum Operations to Reach n](find-optimum-operation4504/) | Easy | python |
-| 17 | [Minimum Sum Subarray](smallest-sum-contiguous-subarray/) | Medium | python |
-| 18 | [Nth Term of Product Sequence](nth-term-in-product-of-previous-k-terms-series/) | Medium | python |
-| 19 | [Pyramid Array with Reduce Operations](pyramid-form3044/) | Medium | python |
-| 20 | [Sequences where Adjacent Divide](count-in-array2138/) | Medium | python |
-| 21 | [Ways to Reach Origin](paths-to-reach-origin3850/) | Medium | python |
+| 2 | [Bridge and Torch](bridge-and-torch-problem/) | Medium | python |
+| 3 | [Count Indices That Escape the Array](good-stones--170647/) | Medium | python |
+| 4 | [Count Palindromic Strings with Constraints](number-of-palindromic-strings2706/) | Medium | python |
+| 5 | [Count Subsequences Divisible by n](number-of-subsequences-in-a-string-divisible-by-n5947/) | Medium | python |
+| 6 | [Longest Common Substring](longest-common-substring1452/) | Medium | python |
+| 7 | [Longest Increasing Path in Matrix](longest-increasing-path-in-a-matrix/) | Hard | python |
+| 8 | [Max Adjacent Diffs Sum with 1 Replacements](modify-array-to-maximize-sum-of-adjacent-differences1729/) | Medium | python |
+| 9 | [Maximum Height Disc Stack](stacking-up-discs1315/) | Hard | python |
+| 10 | [Maximum Weight Transformation of String](maximum-weight-transformation-of-a-given-string3551/) | Medium | python |
+| 11 | [Min Cost To Make Two Strings Identical](minimum-cost-to-make-two-strings-identical1107/) | Medium | python |
+| 12 | [Minimum Cost for n Characters](minimum-time1238/) | Medium | python |
+| 13 | [Minimum Cost Pizza Selection](pizza-mania0155/) | Medium | python |
+| 14 | [Minimum Cost Selection](buying-vegetables0016/) | Medium | python |
+| 15 | [Minimum Elements Outside Subsequences](minimum-number-of-elements-which-are-not-part-of-increasing-or-decreasing-subsequence2617/) | Hard | python |
+| 16 | [Minimum Moves to Sort Permutation](morning-assembly3038/) | Medium | python |
+| 17 | [Minimum Operations to Reach n](find-optimum-operation4504/) | Easy | python |
+| 18 | [Minimum Sum Subarray](smallest-sum-contiguous-subarray/) | Medium | python |
+| 19 | [Nth Term of Product Sequence](nth-term-in-product-of-previous-k-terms-series/) | Medium | python |
+| 20 | [Pyramid Array with Reduce Operations](pyramid-form3044/) | Medium | python |
+| 21 | [Sequences where Adjacent Divide](count-in-array2138/) | Medium | python |
+| 22 | [Ways to Reach Origin](paths-to-reach-origin3850/) | Medium | python |
 
 ## Factorization
 
