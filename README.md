@@ -1,6 +1,6 @@
 # Solutions
 
-**Total solved:** 180 &nbsp;|&nbsp; 🟢 Easy: 48 &nbsp;|&nbsp; 🟡 Medium: 96 &nbsp;|&nbsp; 🔴 Hard: 17
+**Total solved:** 181 &nbsp;|&nbsp; 🟢 Easy: 48 &nbsp;|&nbsp; 🟡 Medium: 97 &nbsp;|&nbsp; 🔴 Hard: 17
 
 _Auto-generated. Do not edit by hand — it will be overwritten on the next sync._
 
@@ -129,7 +129,8 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 |---|---|---|---|
 | 1 | [Count Palindromic Strings with Constraints](number-of-palindromic-strings2706/) | Medium | python |
 | 2 | [Factorials of Large](factorials-of-large-numbers2508/) | Medium | python |
-| 3 | [Numbers with Constraints on Digits and Digit Sum](special-digits--170647/) | Hard | python |
+| 3 | [Initial Arrangement of Cards](card-rotation5834/) | Medium | python |
+| 4 | [Numbers with Constraints on Digits and Digit Sum](special-digits--170647/) | Hard | python |
 
 ## constructive algo
 
@@ -423,7 +424,8 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 
 | # | My Solution | Difficulty | Language |
 |---|---|---|---|
-| 1 | [Minimum Days](minimum-days--170646/) | Medium | python |
+| 1 | [Initial Arrangement of Cards](card-rotation5834/) | Medium | python |
+| 2 | [Minimum Days](minimum-days--170646/) | Medium | python |
 
 ## Prefix Sum
 
@@ -452,8 +454,9 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 
 | # | My Solution | Difficulty | Language |
 |---|---|---|---|
-| 1 | [Min Steps by Knight](steps-by-knight5927/) | Medium | python |
-| 2 | [Shortest Path with at most k Nodes](shortest-path-with-at-most-k-nodes/) | Medium | python |
+| 1 | [Initial Arrangement of Cards](card-rotation5834/) | Medium | python |
+| 2 | [Min Steps by Knight](steps-by-knight5927/) | Medium | python |
+| 3 | [Shortest Path with at most k Nodes](shortest-path-with-at-most-k-nodes/) | Medium | python |
 
 ## Recursion
 
