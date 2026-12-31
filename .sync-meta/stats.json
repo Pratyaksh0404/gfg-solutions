@@ -2136,5 +2136,18 @@
     "topics": [
       "Dynamic Programming"
     ]
+  },
+  {
+    "slug": "card-rotation5834",
+    "title": "Initial Arrangement of Cards",
+    "difficulty": "Medium",
+    "language": "python",
+    "path": "card-rotation5834/",
+    "url": "https://www.geeksforgeeks.org/problems/card-rotation5834/1",
+    "topics": [
+      "permutation",
+      "Combinatorial",
+      "Queue"
+    ]
   }
 ]
