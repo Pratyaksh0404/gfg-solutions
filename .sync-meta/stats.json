@@ -2149,5 +2149,18 @@
       "Combinatorial",
       "Queue"
     ]
+  },
+  {
+    "slug": "split-into-subsequences",
+    "title": "Split into Sorted Subsequences",
+    "difficulty": "Medium",
+    "language": "python",
+    "path": "split-into-subsequences/",
+    "url": "https://www.geeksforgeeks.org/problems/split-into-subsequences/1",
+    "topics": [
+      "Set",
+      "Dynamic Programming",
+      "Greedy"
+    ]
   }
 ]
