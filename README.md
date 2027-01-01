@@ -1,6 +1,6 @@
 # Solutions
 
-**Total solved:** 181 &nbsp;|&nbsp; 🟢 Easy: 48 &nbsp;|&nbsp; 🟡 Medium: 97 &nbsp;|&nbsp; 🔴 Hard: 17
+**Total solved:** 182 &nbsp;|&nbsp; 🟢 Easy: 48 &nbsp;|&nbsp; 🟡 Medium: 98 &nbsp;|&nbsp; 🔴 Hard: 17
 
 _Auto-generated. Do not edit by hand — it will be overwritten on the next sync._
 
@@ -218,7 +218,8 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | 19 | [Nth Term of Product Sequence](nth-term-in-product-of-previous-k-terms-series/) | Medium | python |
 | 20 | [Pyramid Array with Reduce Operations](pyramid-form3044/) | Medium | python |
 | 21 | [Sequences where Adjacent Divide](count-in-array2138/) | Medium | python |
-| 22 | [Ways to Reach Origin](paths-to-reach-origin3850/) | Medium | python |
+| 22 | [Split into Sorted Subsequences](split-into-subsequences/) | Medium | python |
+| 23 | [Ways to Reach Origin](paths-to-reach-origin3850/) | Medium | python |
 
 ## Factorization
 
@@ -287,6 +288,7 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | 12 | [Minimum Platforms](minimum-platforms-1587115620/) | Medium | python |
 | 13 | [Minimum Spanning Tree](minimum-spanning-tree/) | Medium | python |
 | 14 | [Shop in Candy Store](shop-in-candy-store1145/) | Easy | python |
+| 15 | [Split into Sorted Subsequences](split-into-subsequences/) | Medium | python |
 
 ## Hash
 
@@ -480,6 +482,12 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | # | My Solution | Difficulty | Language |
 |---|---|---|---|
 | 1 | [Range GCD Queries](range-gcd-queries3654/) | Medium | python |
+
+## Set
+
+| # | My Solution | Difficulty | Language |
+|---|---|---|---|
+| 1 | [Split into Sorted Subsequences](split-into-subsequences/) | Medium | python |
 
 ## Shortest Path
 
