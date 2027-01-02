@@ -2162,5 +2162,18 @@
       "Dynamic Programming",
       "Greedy"
     ]
+  },
+  {
+    "slug": "number-of-subarrays-with-maximum-values-in-given-range5949",
+    "title": "Subarrays with Max in Range",
+    "difficulty": "Medium",
+    "language": "python",
+    "path": "number-of-subarrays-with-maximum-values-in-given-range5949/",
+    "url": "https://www.geeksforgeeks.org/problems/number-of-subarrays-with-maximum-values-in-given-range5949/1",
+    "topics": [
+      "sliding-window",
+      "two-pointer-algorithm",
+      "Arrays"
+    ]
   }
 ]
