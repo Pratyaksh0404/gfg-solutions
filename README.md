@@ -1,6 +1,6 @@
 # Solutions
 
-**Total solved:** 182 &nbsp;|&nbsp; 🟢 Easy: 48 &nbsp;|&nbsp; 🟡 Medium: 98 &nbsp;|&nbsp; 🔴 Hard: 17
+**Total solved:** 183 &nbsp;|&nbsp; 🟢 Easy: 48 &nbsp;|&nbsp; 🟡 Medium: 99 &nbsp;|&nbsp; 🔴 Hard: 17
 
 _Auto-generated. Do not edit by hand — it will be overwritten on the next sync._
 
@@ -58,14 +58,15 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | 35 | [Smallest Subarray Sum Greater Than x](smallest-subarray-with-sum-greater-than-x5651/) | Easy | python |
 | 36 | [Sort in Specific Order](sort-in-specific-order2422/) | Medium | python |
 | 37 | [String Duplicates Removal](remove-all-duplicates-from-a-given-string4321/) | Easy | python |
-| 38 | [Successful Binary Searches Irrespective of Pivot](count-always-found/) | Medium | python |
-| 39 | [Sum of Subarray Ranges](sum-of-subarray-ranges--102202/) | Medium | python |
-| 40 | [Swap Pairs Make Sum Equal](swapping-pairs-make-sum-equal4142/) | Medium | python |
-| 41 | [Total Point Counts from Intervals](total-point-counts-from-intervals/) | Easy | python |
-| 42 | [Transform Array In-Place](rearrange-an-array-with-o1-extra-space3142/) | Medium | python |
-| 43 | [Values with Equal Array Remainders](k-modulus-array-element0255/) | Easy | python |
-| 44 | [Wave Array](wave-array-1587115621/) | Medium | python |
-| 45 | [Ways to Reach Origin](paths-to-reach-origin3850/) | Medium | python |
+| 38 | [Subarrays with Max in Range](number-of-subarrays-with-maximum-values-in-given-range5949/) | Medium | python |
+| 39 | [Successful Binary Searches Irrespective of Pivot](count-always-found/) | Medium | python |
+| 40 | [Sum of Subarray Ranges](sum-of-subarray-ranges--102202/) | Medium | python |
+| 41 | [Swap Pairs Make Sum Equal](swapping-pairs-make-sum-equal4142/) | Medium | python |
+| 42 | [Total Point Counts from Intervals](total-point-counts-from-intervals/) | Easy | python |
+| 43 | [Transform Array In-Place](rearrange-an-array-with-o1-extra-space3142/) | Medium | python |
+| 44 | [Values with Equal Array Remainders](k-modulus-array-element0255/) | Easy | python |
+| 45 | [Wave Array](wave-array-1587115621/) | Medium | python |
+| 46 | [Ways to Reach Origin](paths-to-reach-origin3850/) | Medium | python |
 
 ## Backtracking
 
@@ -505,6 +506,7 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | 3 | [Maximum Packages within Time](bird-and-maximum-fruit-gathering0509/) | Easy | python |
 | 4 | [Nth Term of Product Sequence](nth-term-in-product-of-previous-k-terms-series/) | Medium | python |
 | 5 | [Smallest Subarray Sum Greater Than x](smallest-subarray-with-sum-greater-than-x5651/) | Easy | python |
+| 6 | [Subarrays with Max in Range](number-of-subarrays-with-maximum-values-in-given-range5949/) | Medium | python |
 
 ## Sorting
 
@@ -608,6 +610,7 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | 3 | [Dominant Pairs](dominant-pairs/) | Easy | python |
 | 4 | [Maximum Packages within Time](bird-and-maximum-fruit-gathering0509/) | Easy | python |
 | 5 | [Sort Two Parts Sorted](sort-the-half-sorted2157/) | Easy | python |
+| 6 | [Subarrays with Max in Range](number-of-subarrays-with-maximum-values-in-given-range5949/) | Medium | python |
 
 ## union-find
 
